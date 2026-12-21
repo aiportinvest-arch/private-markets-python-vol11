@@ -1,0 +1,16 @@
+합성 신고 이름 → 기본 순서(sec→credit→real) / 바꾼 순서(real→credit→sec)
+Northwind Secondary Opportunities II      sec / sec   
+Harbor Continuation Vehicle LP            sec / sec   
+Ridge Real Estate Credit Fund          credit / real    ← 순서에 따라 달라짐
+Oak Infrastructure Secondaries            sec / real    ← 순서에 따라 달라짐
+Cedar Strategic Partnerships III          sec / sec   
+Elm Strategic Partners Co-Invest          sec / sec   
+Pine GP-Led Fund I                         pe / pe    
+Aspen LP Interest Fund                     pe / pe    
+Maple Ventures III                         vc / vc    
+Birch Holdings LP                         unk / unk   
+Spruce Creditor Recovery Fund              hf / hf    
+Cedar Strategic Partnerships III: 걸린 말 = Strategic Partners
+Elm Strategic Partners Co-Invest: 걸린 말 = Strategic Partners
+Spruce Creditor Recovery Fund: 걸린 말 = 없음
+Creditor 와 credit 단어 경계: False True

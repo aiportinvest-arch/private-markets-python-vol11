@@ -1,0 +1,22 @@
+tax 함수 1045줄, 항목 8개:
+  k1 phantom carry ubti fx kr report estate
+유형 탭: pe vc hf credit real sec / 도구 탭에 tax 있음: False
+화면이 부르는 키 41 개
+  ko: 없는 키 0개 []
+  en: 없는 키 0개 []
+  es: 없는 키 0개 []
+  빈 탭 키 'tax.c.' 있음: False
+
+항목 이름(화면 표의 첫 열)
+  k1       소득 통지서(K-1)
+  phantom  이연이익과 현금 불일치
+  carry    성과보수(캐리)와 비용
+  ubti     연금·면세 계좌와 해외 투자자
+  fx       환율과 외화 수익
+  kr       국내 거주자의 분배금 소득 구분
+  report   해외 보유 신고 대상 확인
+  estate   상속·증여 때의 평가
+
+K-1 말고 숫자가 들어간 문구: ['tax.t']
+설명 열 평균 58자, 질문 열 평균 20자
+질문 열이 물음표로 끝남: 8 / 8

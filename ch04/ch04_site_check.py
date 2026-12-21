@@ -1,0 +1,72 @@
+"""4장: 사이트 소스의 예시 상수와 xirr 를 읽어 node 로 돌리고,
+파이썬으로 옮긴 계산(ch04_metrics.py)과 값을 맞춰 본다."""
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from ch04_metrics import cf_calc  # noqa: E402
+
+if "AIPORT_ROOT" not in os.environ:
+    print("사이트 소스가 없으면 ch04/out/ 의 출력 파일을 읽으면 된다")
+    sys.exit(2)
+ROOT = Path(os.environ["AIPORT_ROOT"])
+pages = (ROOT / "app/pages.js").read_text(encoding="utf-8").splitlines()
+common = (ROOT / "app/pcommon.js").read_text(encoding="utf-8").splitlines()
+
+
+def block(lines, head):          # head 로 시작하는 줄부터 닫는 "}" 줄까지
+    i = next(k for k, s in enumerate(lines) if s.startswith(head))
+    if lines[i].rstrip().endswith(";"):
+        return i + 1, lines[i]
+    j = next(k for k in range(i, len(lines)) if lines[k] == "}")
+    return i + 1, "\n".join(lines[i:j + 1])
+
+
+parts = {}
+for name, src, head in [("EXAMPLE", pages, "const EXAMPLE"),
+                        ("tms", pages, "const tms"),
+                        ("cfCalc", pages, "function cfCalc"),
+                        ("xirr", common, "export function xirr")]:
+    no, code = block(src, head)
+    parts[name] = code.replace("export ", "", 1)
+    print(f"{name:<8} 찾은 줄 {no}")
+
+ex = parts["EXAMPLE"]
+rows = [(d, int(v)) for d, v in
+        re.findall(r'\["(\d{4}-\d\d-\d\d)", (-?\d+)\]', ex)]
+nav = int(re.search(r"nav: (\d+)", ex).group(1))
+nav_date = re.search(r'navDate: "([\d-]+)"', ex).group(1)
+print("예시 행", len(rows), "평가금액", nav, "기준일", nav_date)
+
+js = "\n".join(parts[k] for k in ("xirr", "EXAMPLE", "tms", "cfCalc"))
+js += """
+const out = [600, 700, 800].map(n => {
+  const r = cfCalc({ ...EXAMPLE, nav: n });
+  return { nav: n, tvpi: r.tvpi, irr: r.irr };
+});
+console.log(JSON.stringify(out));"""
+node = shutil.which("node")
+js_res = None
+if node:
+    p = subprocess.run([node, "-e", js], capture_output=True, text=True)
+    if p.returncode == 0:
+        js_res = {d["nav"]: d for d in json.loads(p.stdout)}
+    else:
+        print("node 실행 실패:", p.stderr.strip()[:200])
+else:
+    print("node 가 없어 파이썬 값만 찍는다")
+
+print(" 평가   TVPI(py)  IRR(py)     IRR(js)     차이")
+for n in (600, 700, 800):
+    r = cf_calc(rows, n, nav_date)
+    line = f"{n:5d}  {r['tvpi']:.4f}  {r['irr'] * 100:9.6f}%"
+    if js_res:
+        j = js_res[n]["irr"]
+        line += f"  {j * 100:9.6f}%  {abs(j - r['irr']):.1e}"
+    print(line)
+    print(f"       화면 표기: TVPI {r['tvpi']:.2f}x  IRR {r['irr'] * 100:.1f}%")

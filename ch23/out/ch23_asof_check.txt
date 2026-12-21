@@ -1,0 +1,42 @@
+1) sources.json built = 2026-11-19, 출처 16개
+  출처      표의 날짜       파일의 날짜     같은가  built 까지 날 수
+  vcs      2025          2025          연도만      —  (m)
+  calstrs  2025-06-30    2025-06-30    예      507  (a)
+  formpf   2025Q4        2025Q4        예      323  (q)
+  f13      31-DEC-2025   31-DEC-2025   예      323  (q)
+  kvic     2025-12-31    2025-12-31    예      323  (a)
+  formd    2026Q1        2026Q1        예      233  (q)
+  calpers  2026-03-31    2026-03-31    예      233  (q)
+  secfin   2026-09-30    2026-09-30    예       50  (q)
+  kofia    20261031      20261031      예       19  (m)
+  fscnav   2026-11-17    2026-11-17    예        2  (d)
+  rate     2026-11-17    2026Q4        아니요      2  (d)
+  idx      2026-11-17    2026-11-17    예        2  (d)
+  dart     2026-11-19    2026-11-19    예        0  (d)
+  mkt      2026-11-19    2026-11-17    아니요      0  (d)
+  opt      2026-11-19    2026-11-19    예        0  (d)
+  ecos     2026-11-19    2026Q4        아니요      0  (d)
+
+2) 출처 표에 없는 날짜
+  kr.vt.asof(벤처투자조합 등록) = 2026-07-31  ← kvic 줄은 fof.asof 2025-12-31 를 쓴다
+  maturity.json asof = 2026-07-31
+  pik.json asof = 2026-11-25
+  series.json asof = 2026-09-30
+  extra.json 에는 asof 가 없다. 금리 마지막 분기 = 2026Q4
+
+3) 파이프라인에서 asof 가 자료가 아닌 값으로 정해지는 곳
+  pipeline/build_dart.py:102  asof = dt.date.today().isoformat()
+  pipeline/build_data.py:141  asof = "2025"
+  pipeline/build_data.py:146  asof = "2025-12-31"
+  pipeline/build_data.py:148  asof = BUILT
+  pipeline/build_data.py:177  asof.calpers = "2026-03-31"
+  pipeline/build_data.py:177  asof.calstrs = "2025-06-30"
+  pipeline/build_data.py:245  asof = BUILT (출처 dart)
+  pipeline/build_data.py:246  asof = tools["sp500"]["asof"] (출처 rate)
+  pipeline/build_data.py:247  asof = tools["sp500"]["asof"] (출처 idx)
+  pipeline/build_data.py:248  asof = BUILT (출처 mkt)
+  pipeline/build_data.py:249  asof = BUILT (출처 opt)
+  pipeline/build_data.py:250  asof = BUILT (출처 ecos)
+  pipeline/build_market.py:128  asof = dt.date.today().isoformat()
+  pipeline/build_market.py:140  asof = "2026-07-31"
+  pipeline/build_pik.py:40  asof = dt.date.today().isoformat()

@@ -1,0 +1,103 @@
+"""20장: pages.js 의 PRESET 을 읽고 simOne·portfolio·rebalance 를
+파이썬으로 옮겨 화면의 기본값으로 돌린다."""
+import os
+import re
+import sys
+from pathlib import Path
+
+RAMP = [1, 1.32, 2, 2, 2]
+KS = ["pe", "vc", "credit", "real", "sec"]
+W0 = {"pe": 40, "vc": 10, "credit": 25, "real": 15, "sec": 10}
+
+
+def load_preset():
+    if "AIPORT_ROOT" not in os.environ:
+        print("사이트 소스가 없으면 ch20/out/ 의 출력 파일을 읽으면 된다")
+        sys.exit(2)
+    src = Path(os.environ["AIPORT_ROOT"]) / "app/pages.js"
+    line = next(s for s in src.read_text(encoding="utf-8").splitlines()
+                if s.startswith("const PRESET"))
+    return {k: {kk: float(v) for kk, v in re.findall(r"(\w+): ([\d.]+)", b)}
+            for k, b in re.findall(r"(\w+): \{([^}]*)\}", line)}
+
+
+def sim_one(C, p, N):
+    nav, unf, out = 0.0, C, []
+    for y in range(1, N + 1):
+        rp = RAMP[y - 1] if y <= len(RAMP) else 2
+        call = min(1, p["r"] * rp) * unf if y <= 6 else 0.0
+        gr = nav * (1 + p["g"])
+        rd = 1 if y >= p["L"] else (y / p["L"]) ** p["B"]
+        dist = min(gr, rd * gr)
+        nav = gr + call - dist
+        unf -= call
+        out.append((dist - call, nav))
+    return out
+
+
+def portfolio(P, n, T=1000, W=W0, N=18):
+    net, nav = [0.0] * N, [0.0] * N
+    tw = sum(W.values())
+    for k in KS:
+        C = T * W[k] / tw / n
+        for v in range(n):
+            for y, (nt, nv) in enumerate(sim_one(C, P[k], N - v)):
+                net[y + v] += nt
+                nav[y + v] += nv
+    cum, c = [], 0.0
+    for x in net:
+        c += x
+        cum.append(c)
+    mn = min(cum)
+    my = cum.index(mn) + 1
+    bk = next((i + 1 for i, v in enumerate(cum) if i > my and v >= 0), 0)
+    return {"min": -mn, "minY": my, "bk": bk,
+            "end": cum[-1] + nav[-1], "peak": max(nav)}
+
+
+def rebalance(P, k, tg=500, Y=12, ov=1.0):
+    p, unit, unf = P[k], [0.0] * Y, [0.0] * Y
+    for v in range(Y):
+        for y, (_, nv) in enumerate(sim_one(1, p, Y - v)):
+            unit[y + v] += nv
+        u = 1.0
+        for y in range(Y - v):
+            rp = RAMP[y] if y < len(RAMP) else 2
+            call = min(1, p["r"] * rp) * u if y < 6 else 0.0
+            u -= call
+            unf[y + v] += u
+    need = tg / unit[Y - 1]
+    nav, un = unit[Y - 1] * need * ov, unf[Y - 1] * need * ov
+    return {"an": need * ov, "nav": nav, "unf": un,
+            "cum": need * ov * Y, "expo": (nav + un) / nav}
+
+
+if __name__ == "__main__":
+    P = load_preset()
+    print("PRESET (납입속도 r, 성장 g, 수명 L, 분배모양 B)")
+    for k, v in P.items():
+        print(f"  {k:7}", "  ".join(f"{kk}={vv:g}" for kk, vv in v.items()))
+    print("\n[portfolio] 총 약정 1,000, 비중 40/10/25/15/10, 18년")
+    print(" 나눔  최대묶임  바닥  본전  18년끝(누적+평가)  최대평가")
+    for n in (1, 3, 5):
+        r = portfolio(P, n)
+        print(f" {n}년  {r['min']:8.1f}  {r['minY']:3}년 {r['bk']:3}년"
+              f"  {r['end']:14.1f}  {r['peak']:9.1f}")
+    print("\n[rebalance] 목표 500, 12년, 배율 100%")
+    print(" 유형     연간약정  평가   미납입  누적약정  노출÷평가")
+    for k in KS:
+        r = rebalance(P, k)
+        print(f" {k:7} {r['an']:8.1f} {r['nav']:6.0f} {r['unf']:7.0f}"
+              f" {r['cum']:8.0f}  {r['expo'] * 100:6.0f}%")
+    r = rebalance(P, "pe", ov=1.3)
+    print(f"\n사모주식 배율 130%: 연간 {r['an']:.1f}, 평가 {r['nav']:.0f},\n"
+          f"  미납입 {r['unf']:.0f}, 노출 {r['expo'] * 100:.0f}%")
+    print("\n[lab] 약정 500, 16년, 조정 없음: 최대 묶임 / 0 이상 회복")
+    for k in KS:
+        cum, c = [], 0.0
+        for nt, _ in sim_one(500, P[k], 16):
+            c += nt
+            cum.append(c)
+        my = cum.index(min(cum))
+        by = next((i + 1 for i, v in enumerate(cum) if v >= 0 and i > my), 0)
+        print(f" {k:7} {-min(cum):6.0f}  {by:2}년")

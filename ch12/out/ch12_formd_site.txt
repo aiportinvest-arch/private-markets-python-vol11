@@ -1,0 +1,32 @@
+기준 2026Q1 분기 2023Q1 ~ 2026Q1 13 개
+세컨더리 추정 신고: 최근 46 건, 누적 500 건
+2023Q1  32건 판매액  0.83B 여섯 유형 중 6위
+2023Q2  20건 판매액  1.81B 여섯 유형 중 6위
+2023Q3  45건 판매액  1.59B 여섯 유형 중 6위
+2023Q4  44건 판매액  0.23B 여섯 유형 중 6위
+2024Q1  37건 판매액  1.59B 여섯 유형 중 6위
+2024Q2  39건 판매액  0.46B 여섯 유형 중 6위
+2024Q3  44건 판매액  2.19B 여섯 유형 중 6위
+2024Q4  27건 판매액  1.38B 여섯 유형 중 6위
+2025Q1  21건 판매액  0.46B 여섯 유형 중 6위
+2025Q2  33건 판매액  1.47B 여섯 유형 중 6위
+2025Q3  52건 판매액  3.64B 여섯 유형 중 6위
+2025Q4  60건 판매액  5.41B 여섯 유형 중 6위
+2026Q1  46건 판매액  1.75B 여섯 유형 중 6위
+유형별 누적: pe 13202, vc 22009, hf 4734, credit 1903, real 1318, sec 500, unk 9718
+SEC 펀드 구분(원래 칸) 누적:
+  Venture Capital Fund    22076
+  Private Equity Fund     14840
+  Other Investment Fund   11483
+  Hedge Fund               4985
+합계: SEC 유형 53384 / 사이트 분류 53384
+상위 20 건이 걸린 말: {'secondar': 11, 'strategic partners': 6, 'continuation': 3}
+'strategic partners' 로만 걸린 신고(이름, 분기, 판매액 백만 달러):
+  PAI Strategic Partnerships II SCSp           2025Q3   857M
+  ICONIQ Strategic Partners VIII Co-Invest, L. 2026Q1   636M
+  Strategic Partners X Private Investors, LLC  2025Q3   515M
+  GCP Strategic Partners Fund I, L.P.          2025Q3   278M
+  GCP Strategic Partners Fund I Feeder, L.P.   2025Q3   171M
+  Strategic Partners X Private Investors Offsh 2025Q3   154M
+상위 20건 판매액 10.88B / 최근 4분기 합계 12.28B
+1위 Ares Credit Secondaries (Unlevered) LP: 3.20B, 투자자 2명

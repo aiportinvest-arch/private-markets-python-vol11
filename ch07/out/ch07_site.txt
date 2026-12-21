@@ -1,0 +1,26 @@
+[Form PF 2025Q4] 사모주식 27,682개, 순자산 8,523B, 총자산 9,334B
+  차입 비율 5.7%, 여섯 유형 순자산 중 45.9%
+  2013Q1→2025Q4 순자산 배수 5.79배
+[Form D 2026Q1] 최초 신고 1,307건, 최근 4분기 4,620건 평균 39.3M달러
+[calpers buyout] n=349 n_irr=296 IRR=[8.075, 13.2, 19.7]
+   성숙 n=143 IRR=[8.8, 12.3, 16.7]
+[calpers growth] n=14 n_irr=12 IRR=[6.45, 9.35, 12.15]
+   성숙 n=5 IRR=[5.7, 7.8, 11.9]
+[calpers all] n=485 n_irr=402 IRR=[7.65, 12.9, 20.575]
+   성숙 n=181 IRR=[7.8, 11.7, 16.3]
+[calstrs buyout] n=347 n_irr=335 IRR=[7.955, 13.36, 18.825]
+   성숙 n=240 IRR=[8.328, 13.26, 18.807]
+[calstrs growth] n=21 n_irr=19 IRR=[4.31, 14.34, 15.91]
+   성숙 n=12 IRR=[13.953, 15.73, 24.045]
+[calstrs all] n=477 n_irr=460 IRR=[7.337, 12.97, 18.05]
+   성숙 n=341 IRR=[8.0, 13.08, 17.83]
+[금융위 2026-11-17] PEF 3.598조원, 12개월 전 5.074조원, 변화 -29.1%
+떼어 온 정의: 6 개
+  Alpha Capital Partners VII       → buyout
+  Beta Growth Equity Fund III      → growth
+  Gamma Credit Opportunities II    → credit
+  Delta Energy Partners IV         → real
+  Epsilon Secondary Fund           → sec
+  Zeta Growth Credit Fund          → credit
+  Eta Ventures Growth II           → vc
+  Theta Infrastructure Partners    → real
