@@ -1,0 +1,22 @@
+función tax en la línea 1045, 8 puntos:
+  k1 phantom carry ubti fx kr report estate
+Pestañas de tipo: pe vc hf credit real sec / tax en herramientas: False
+Claves que pide la pantalla: 41
+  ko: claves ausentes 0 []
+  en: claves ausentes 0 []
+  es: claves ausentes 0 []
+  existe la clave vacía 'tax.c.': False
+
+Nombres de los puntos (primera columna de la tabla)
+  k1       Estado de ingresos (K-1)
+  phantom  Renta imponible sin efectivo
+  carry    Carried interest y gastos
+  ubti     Cuentas exentas e inversores extranjeros
+  fx       Divisas e ingresos en el exterior
+  kr       Clase de ingreso para residentes coreanos
+  report   Declaración de tenencias en el exterior
+  estate   Valoración en herencias y donaciones
+
+Textos con cifras además de K-1: ninguno
+Columna de descripción: media 139 car.; preguntas: media 51
+Preguntas que terminan en signo de interrogación: 8 / 8

@@ -1,0 +1,9 @@
+No noise (screen model): end cum. 606.7, peak 696.6
+
+1,000 synthetic scenarios, growth = 12% + normal noise (sd 15pp)
+ split| end cum.: 5%  med   95% width | peak out: med  95%
+  1y |      85   563  1249  1165 |       751   778
+  3y |      86   578  1202  1115 |       698   733
+  5y |     117   575  1175  1058 |       590   644
+
+Scenarios where the 5-yr split ends below the 1-yr: 50%

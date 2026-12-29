@@ -1,0 +1,17 @@
+1) Tools tab sidebar
+  [Calculate] Performance calculator, Public market comparison (PME)
+  [Plan] Fee waterfall, Commitment simulator
+  [New here] What is private investing?
+
+2) guide(): 6 steps, 12 terms, types from TYPE_SETS
+  Uses of data (D.): 0 / href( calls: 1 / ready: ['{ page: "guide" }']
+  Data main() still loads on the tools tab: ["tools", "sources"]
+
+3) 43 string keys, missing: {'ko': 0, 'en': 0, 'es': 0}
+  terms: TVPI · DPI · RVPI · IRR · PME · J-curve
+        Capital call · Carried interest (carry) · Hurdle (preferred return) · GP and LP · Vintage · NAV
+
+4) en.json: 1,191 strings, 'investor profile' in 0
+  intro button 'Private equity overview' → pe/overview.html
+  intro button 'I am new here' → tools/guide.html
+  Screen the tools tab icon opens: calc

@@ -1,0 +1,11 @@
+tipo VC     media    8.8%  mediana    2.0%  rango  -13.8~  28.0% (ancho  41.8pp)
+tipo buyout media   14.4%  mediana   13.4%  rango    9.8~  17.6% (ancho   7.8pp)
+tipo VC: media 5 mayores 66.5%, resto de 49 3.0%
+
+media real de todas          5.36M
+media con vacíos como cero   4.10M (divisor 1000)
+media sin las vacías         5.55M (divisor 739)
+
+54 fondos, 48 de 4 años o menos
+todos      cuartiles DPI [25, 50, 75]: [0. 0. 0.]
+10+ años   cuartiles DPI             : [1.45 1.55 1.78]

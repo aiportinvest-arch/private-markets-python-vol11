@@ -1,0 +1,9 @@
+Sin ruido (modelo): acum. final 606.7, máximo 696.6
+
+1,000 escenarios sintéticos, crec. = 12% + ruido normal (de 15 pp)
+ rep.| acum. final: 5% med. 95% rango | máx. inmov.: med.  95%
+  1 a |      85   563  1249  1165 |       751   778
+  3 a |      86   578  1202  1115 |       698   733
+  5 a |     117   575  1175  1058 |       590   644
+
+Escenarios en que repartir en 5 años termina peor que en 1: 50%

@@ -1,0 +1,11 @@
+index 41 points  2016-12-30 to 2026-11-17  first 100.0  last 327.87
+build.py line 138 condition "sp500" in tl -> False / max 341.77
+KS-PME 0.8562  Direct Alpha -3.35%  value 600
+KS-PME 0.9241  Direct Alpha -1.69%  value 700
+KS-PME 0.9919  Direct Alpha -0.17%  value 800
+KS-PME 0.9241  Direct Alpha -1.69%  linear interpolation
+KS-PME 0.8626  Direct Alpha -3.14%  assumed 1.5% dividend
+first call 2016-06-30: outside index range -> not computed
+
+2019-03-31 index 126.70 -> 2025-12-31 index 305.76  13.93% a year (6.75 years)
+midpoint of first two quarters: log 102.728  linear 102.765

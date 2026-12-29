@@ -1,0 +1,8 @@
+noise | one draw: slope   R²  | 200 draws: wrong sign   slope 5~95%
+  0.5 |    -2.43         0.90 |     0.0%        -2.63 ~  -2.21
+  2.0 |    -1.58         0.20 |     0.0%        -3.24 ~  -1.59
+  4.0 |    -3.84         0.22 |     0.0%        -3.96 ~  -0.72
+  7.4 |    -0.75         0.00 |     8.0%        -4.87 ~  +0.65
+
+Std. dev. of rate changes 0.57pp, points near 0 (|x|<0.1) 13 of 51
+Noise 4.0: slope -0.93; without the largest rate move (-1.04pp): -0.64

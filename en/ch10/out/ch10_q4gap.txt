@@ -1,0 +1,22 @@
+ nav: Q1 99/100  Q2 99/100  Q3 100/100  Q4 80/80
+ nii: Q1 83/100  Q2 85/100  Q3 83/100  Q4 22/80
+ div: Q1 48/100  Q2 37/100  Q3 35/100  Q4 18/80
+net investment income cells (from 2022Q1):
+  FSK   xx3xxx3xxx3xxx3xxx3
+  GBDC  12x412x412x412x412x
+  PSEC  123412341x341x341x3
+  TSLX  xxxxxxxx123x123x123
+  OCSL  12x412x412x412x412x
+  CSWC  x234x234x234x234x23
+  MFIC  12341234123x123x123
+  BCSF  1234123412341234123
+  FDUS  xxxxxxxxxxxxxxxxxxx
+  all the others: 123x123x123x123x123
+last quarter 2026Q3 with empty NII: GBDC, OCSL, FDUS
+  GBDC  NII 2026-06-30 / equity 2026-09-30 → 0.0939
+  OCSL  NII 2026-06-30 / equity 2026-09-30 → 0.0954
+  FDUS  NII none / equity 2026-09-30 → None
+  SLRC  NII 2026-09-30 / equity none → None
+names in pik.json 10 / occurrences of 'pik' in pages.js 0
+synthetic: filled Q4 109.0
+synthetic: with the old Q2 value, Q4 is 115.0 (gap +6.0, all landing in Q4)

@@ -1,0 +1,22 @@
+tax function at line 1045, 8 items:
+  k1 phantom carry ubti fx kr report estate
+Type tabs: pe vc hf credit real sec / tax in tool tabs: False
+Keys the screen calls: 41
+  ko: missing keys 0 []
+  en: missing keys 0 []
+  es: missing keys 0 []
+  blank-tab key 'tax.c.' exists: False
+
+Item names (first column of the screen table)
+  k1       Income statement (K-1)
+  phantom  Taxable income without cash
+  carry    Carried interest and expenses
+  ubti     Tax-exempt accounts and foreign investors
+  fx       Currency and foreign income
+  kr       Income class for Korean residents
+  report   Foreign holdings reporting
+  estate   Valuation for inheritance and gifts
+
+Strings with digits other than K-1: none
+Description column avg 121 chars, question column avg 47
+Question column ends with a question mark: 8 / 8

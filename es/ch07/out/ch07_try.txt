@@ -1,0 +1,15 @@
+60 fondos (37 maduros, 2021 o después 23)
+todos   cuartiles TIR [25, 50, 75]: [6.775, 11.5, 17.05]
+maduros cuartiles TIR [25, 50, 75]: [9.2, 12.6, 17.5]
+
+añadas      n  mediana
+≤2009        5    14.2
+2010–14     16    12.5
+2015–18      9    13.1
+2019–21     14    12.1
+2022–24     13     9.0
+2025+        3   vacío
+
+q3 de un grupo de 4: None
+q3 de un grupo de 5: [12.0, 14.0, 16.0]
+orden del sitio → credit / orden invertido → growth

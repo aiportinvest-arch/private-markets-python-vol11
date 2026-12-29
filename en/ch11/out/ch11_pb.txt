@@ -1,0 +1,15 @@
+universe 75 names: {'infra': 31, 'mortgage': 6, 'reit': 24, 'etf': 14}
+names with ratios 47 currency {'USD': 33, 'KRW': 14}
+with a latest P/B 46, below 1x 18
+  infra    17 names, median  2.24 below 1x 3
+  mortgage  6 names, median  0.57 below 1x 5
+  reit     23 names, median  1.06 below 1x 10
+  mortgage: BXMT 0.67, STWD 0.84, ARI 1.09, KREF 0.39, ACRE 0.43, TRTX 0.46
+latest mean P/B 2.79x, latest median 1.31x
+peak mean P/B 39.78x (2024Q1), median that quarter 1.49x, largest value IRM 1268.5x
+first P/B quarter, Korean names 2022Q1 / Korean names with no P/B at all ['088980.KS']
+pe: 7 of 14 names have ratios
+vc: 13 of 13 names have ratios
+hf: 0 of 6 names have ratios
+sec: 1 of 6 names have ratios
+credit: 19 of 20 names have ratios

@@ -1,0 +1,37 @@
+1) Defaults (commit 100, 12 yr, 25% yr 1, growth 10%, life 10, shape 2.5)
+  year   call   dist     value    cum.  unfunded
+     1   25.0    0.0      25.0   -25.0  75.0
+     2   24.8    0.5      51.8   -49.3  50.2
+     3   25.1    2.8      79.3   -71.6  25.1
+     4   12.6    8.8      90.9   -75.3  12.6
+     5    6.3   17.7      88.6   -63.9   6.3
+     6    3.1   27.2      73.4   -39.9   3.1
+     7    0.0   33.1      47.7    -6.8   3.1
+     8    0.0   30.0      22.4    23.2   3.1
+     9    0.0   18.9       5.7    42.2   3.1
+    10    0.0    6.3       0.0    48.5   3.1
+    11    0.0    0.0       0.0    48.5   3.1
+    12    0.0    0.0       0.0    48.5   3.1
+  Trough year 4 -75.3, cum. positive year 8, year 10 48.5, never-called 3.1
+
+2) Profile A: commit 20m won (1 = 200k won); amounts in 10k won
+  default    trough y4  -1,506  positive year 8  year 10    +970
+  growth 0%  trough y4  -1,545  positive never   year 10      +0
+  growth 5%  trough y4  -1,526  positive year 8  year 10    +437
+  growth 15% trough y4  -1,485  positive year 7  year 10  +1,616
+  shape 1    trough y3  -1,079  positive year 6  year 10    +495
+  shape 4    trough y4  -1,692  positive year 9  year 10  +1,300
+
+3) Profile C: commit 50m won (1 = 500k won), living costs 1,000 (10k won)
+  year  1 net  -1,250  cum.  -1,250  no
+  year  2 net  -1,213  cum.  -2,463  no
+  year  3 net  -1,116  cum.  -3,579  no
+  year  4 net    -187  cum.  -3,766  no
+  year  5 net    +570  cum.  -3,196  partly
+  year  6 net  +1,202  cum.  -1,994  yes
+  year  7 net  +1,656  cum.    -338  yes
+  year  8 net  +1,501  cum.  +1,162  yes
+  year  9 net    +947  cum.  +2,110  partly
+  year 10 net    +314  cum.  +2,424  partly
+  Year by which half of all distributions arrive: 7
+  Year-5 value 88.6 → 4,431, at 10% off 3,988, at 20% off 3,544

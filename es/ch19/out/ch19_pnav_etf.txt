@@ -1,0 +1,18 @@
+Fecha 2026-11-17 / trimestres 2022Q1 ~ 2026Q3
+
+[P/NAV] cesta, último -13.0% · con descuento 16/20
+  mediana del último -23.1% · rango -61.2% ~ +60.9%
+  z baja SLRC  último  -35.0%  media  -18.3%  z -2.1
+  z baja NMFC  último  -35.2%  media  -11.8%  z -2.1
+  z baja PSEC  último  -61.2%  media  -41.8%  z -1.6
+  nombres con z < -1: 10
+
+[ETF] 756 días; tab ETF cesta corr. error dif. acum.
+  credit BIZD  BDC   0.97    4.3%    +3.5%
+  pe     PSP   MGR   0.90   11.1%   -13.2%
+  vc     ARKVX VC    0.05   36.6%   +82.0%
+  hf     QAI   HF    0.18    8.9%    +6.0%
+  real   IGF   REAL  0.80    7.6%   +13.6%
+  sec    PSP   SEC   0.79   13.2%    -0.1%
+
+Días con rendimiento cero: {'BDC': 1, 'MGR': 0, 'VC': 48, 'SEC': 7}

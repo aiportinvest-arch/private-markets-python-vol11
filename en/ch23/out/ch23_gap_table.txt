@@ -1,0 +1,28 @@
+1) GAPN = 5, 6 tabs → 5 + 3 shared rows each
+  tab                 Blank         Stand-in     Derived only        Not built  total
+  pe                      5                1                0                2      8
+  vc                      5                1                1                1      8
+  hf                      5                2                0                1      8
+  credit                  3                3                1                1      8
+  real                    4                1                1                2      8
+  sec                     3                3                1                1      8
+  total                  25               11                4                8     48
+  Type rows without the 3 shared: {'blank': 19, 'none': 2, 'derived': 4, 'proxy': 5} = 30
+  Tabs with a key for row 6: none (GAPN fits)
+
+2) Rows whose status differs by language: none
+
+3) Shared rows
+  1. Example numbers in every tool [Stand-in] These are made-up examples, not real fun…
+  2. Currency-hedge cost tool [Blank] Not part of this first version (only the…
+  3. Paid databases [Not built] Not used. Only public data and your own …
+  Grouped screen holding the fxhedge view: ['ratehub'] / function defined: True
+  view: 'Currency-hedge cost', grouped screen: 'Rates and regimes'
+  Tools tab screens: ['calc', 'pme', 'fees', 'commit', 'guide']
+
+4) Reason wording of the 30 type rows (first matching group)
+  paid/member    5 rows: pe1 vc1 vc5 hf1 real1
+  not built      2 rows: pe2 real3
+  not collected  9 rows: pe3 pe4 pe5 hf3 hf4 credit4 real5 sec1 sec5
+  no category    9 rows: vc2 hf2 hf5 credit1 credit2 credit3 real2 sec2 sec4
+  sample/unit    5 rows: vc3 vc4 credit5 real4 sec3

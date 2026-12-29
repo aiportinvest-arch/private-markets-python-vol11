@@ -1,0 +1,14 @@
+L (gross÷net)     asset -5% -10%   -20%
+VC 1.04          -5.2%  -10.4%  -20.8%
+PE 1.10          -5.5%  -11.0%  -22.0%
+Hedge 2.41      -12.1%  -24.1%  -48.2%
+Securit. 2.78   -13.9%  -27.8%  -55.6%
+If L exceeds 1/0.2 = 5, a -20% asset drop wipes out net assets: 5.0
+return 0.5%/qtr, inflow +1.13%/qtr → net x2.29 (returns alone x1.29)
+return 1.5%/qtr, inflow +0.14%/qtr → net x2.29 (returns alone x2.14)
+return 2.5%/qtr, inflow -0.84%/qtr → net x2.29 (returns alone x3.52)
+Q1: pending  30.0, cap  10.0, paid  10.0 ( 33.3% pro rata)
+Q2: pending  20.0, cap   9.0, paid   9.0 ( 45.0% pro rata)
+Q3: pending  11.0, cap   8.1, paid   8.1 ( 73.6% pro rata)
+Q4: pending   2.9, cap   7.3, paid   2.9 (100.0% pro rata)
+It took 4 quarters to pay the whole request of 30

@@ -1,0 +1,26 @@
+[Form PF 2025Q4] private equity 27,682 funds, net 8,523B, gross 9,334B
+  borrowing 5.7%, 45.9% of six-type net assets
+  2013Q1→2025Q4 net assets x5.79
+[Form D 2026Q1] first filings 1,307, last 4 quarters 4,620, average $39.3M
+[calpers buyout] n=349 n_irr=296 IRR=[8.075, 13.2, 19.7]
+   mature n=143 IRR=[8.8, 12.3, 16.7]
+[calpers growth] n=14 n_irr=12 IRR=[6.45, 9.35, 12.15]
+   mature n=5 IRR=[5.7, 7.8, 11.9]
+[calpers all] n=485 n_irr=402 IRR=[7.65, 12.9, 20.575]
+   mature n=181 IRR=[7.8, 11.7, 16.3]
+[calstrs buyout] n=347 n_irr=335 IRR=[7.955, 13.36, 18.825]
+   mature n=240 IRR=[8.328, 13.26, 18.807]
+[calstrs growth] n=21 n_irr=19 IRR=[4.31, 14.34, 15.91]
+   mature n=12 IRR=[13.953, 15.73, 24.045]
+[calstrs all] n=477 n_irr=460 IRR=[7.337, 12.97, 18.05]
+   mature n=341 IRR=[8.0, 13.08, 17.83]
+[FSC Korea 2026-11-17] PEF KRW 3.598tn, 12m ago 5.074tn, change -29.1%
+definitions lifted: 6
+  Alpha Capital Partners VII       → buyout
+  Beta Growth Equity Fund III      → growth
+  Gamma Credit Opportunities II    → credit
+  Delta Energy Partners IV         → real
+  Epsilon Secondary Fund           → sec
+  Zeta Growth Credit Fund          → credit
+  Eta Ventures Growth II           → vc
+  Theta Infrastructure Partners    → real

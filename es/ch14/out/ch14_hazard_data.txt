@@ -1,0 +1,34 @@
+Form PF 2013Q1~2025Q4, 52 trimestres (al 2025Q4)
+
+tipo             var.  peor tr. caída máx  bajas   n
+Capital privado   14.7%    -2.2%    -2.4%     27%   51
+Capital riesgo    30.4%    -1.6%    -1.8%     14%   51
+Cobertura          6.6%    -8.5%    -8.5%     24%   51
+Inmobiliario      12.1%    -3.3%    -4.7%     22%   51
+Titulizados       14.8%   -10.3%   -10.3%     14%   51
+Otros privados    13.1%    -7.6%   -15.4%     37%   51
+
+tipo             sin cambio  mejor tr.     T4   T1-3
+Capital privado    4  2021Q4  34.6%     14.1%    0.2%
+Capital riesgo    18  2025Q4  55.7%     30.2%    0.4%
+Cobertura          0  2013Q4   8.9%      1.4%    1.8%
+Inmobiliario      14  2020Q4  21.5%     11.5%    0.1%
+Titulizados       14  2024Q4  40.7%      9.5%    0.6%
+Otros privados     0  2013Q4  23.6%     10.0%   -0.1%
+
+tipo             bruto   neto br./net  deuda  activ.-10%
+Capital privado   9334   8523  1.10x    5.7%   -11.0%
+Capital riesgo     705    679  1.04x    0.6%   -10.4%
+Cobertura        14417   5992  2.41x   54.7%   -24.1%
+Inmobiliario      1257    972  1.29x   18.9%   -12.9%
+Titulizados       1207    434  2.78x   48.7%   -27.8%
+Otros privados    2278   1986  1.15x    6.3%   -11.5%
+(activos brutos y netos: cuadros 2.1 y 2.3 del Form PF tal cual)
+
+bruto/neto estimado desde la deuda = 1/(1-deuda)
+  Capital privado  estim.  1.06x  real  1.10x
+  Capital riesgo   estim.  1.01x  real  1.04x
+  Cobertura        estim.  2.21x  real  2.41x
+  Inmobiliario     estim.  1.23x  real  1.29x
+  Titulizados      estim.  1.95x  real  2.78x
+  Otros privados   estim.  1.07x  real  1.15x

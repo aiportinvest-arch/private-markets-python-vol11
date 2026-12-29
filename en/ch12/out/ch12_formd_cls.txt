@@ -1,0 +1,16 @@
+synthetic name → default order (sec→credit→real) / reversed (real→credit→sec)
+Northwind Secondary Opportunities II      sec / sec   
+Harbor Continuation Vehicle LP            sec / sec   
+Ridge Real Estate Credit Fund          credit / real    ← order matters
+Oak Infrastructure Secondaries            sec / real    ← order matters
+Cedar Strategic Partnerships III          sec / sec   
+Elm Strategic Partners Co-Invest          sec / sec   
+Pine GP-Led Fund I                         pe / pe    
+Aspen LP Interest Fund                     pe / pe    
+Maple Ventures III                         vc / vc    
+Birch Holdings LP                         unk / unk   
+Spruce Creditor Recovery Fund              hf / hf    
+Cedar Strategic Partnerships III: matched = Strategic Partners
+Elm Strategic Partners Co-Invest: matched = Strategic Partners
+Spruce Creditor Recovery Fund: matched = none
+word boundary, Creditor vs Credit: False True

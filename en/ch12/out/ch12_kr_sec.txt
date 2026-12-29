@@ -1,0 +1,23 @@
+partnership data as of 2026-07-31 / fund-of-funds data as of 2025-12-31
+all partnerships 2534 secondary purpose 221  committed KRW 4.058 trillion
+year   all secondary  by count by amount
+2020   184        7      3.8%      1.7%
+2021   365       36      9.9%      4.2%
+2022   348       27      7.8%      3.2%
+2023   277       23      8.3%      8.1%
+2024   267       40     15.0%     11.0%
+2025   310       34     11.0%      9.0%
+2026   204       23     11.3%      6.0%
+2026 is a partial year, only through 2026-07-31
+2024: secondary 40 ÷ 0.150 = 267 / actual total 267
+purpose classes (top 8: count, committed KRW trillion):
+  해당없음        2248  66.722
+  Secondary    221   4.058
+  M&A           28   1.428
+  해외진출          19   0.887
+  테일엔드          11   0.159
+  LP지분유동화        4   0.115
+  재간접펀드          3   0.307
+purposes close to secondaries but filed separately: 테일엔드 11, LP지분유동화 4 → combined 236
+managers with most secondary partnerships (top 3): 에이아이피벤처파트너스 13, 유니온투자파트너스 7, 케이비인베스트먼트 6
+the top 10 hold 56 partnerships = share of all secondaries 25.3%

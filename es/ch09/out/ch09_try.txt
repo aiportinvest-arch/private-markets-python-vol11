@@ -1,0 +1,14 @@
+L (bruto÷neto)   activo -5% -10%  -20%
+VC 1.04          -5.2%  -10.4%  -20.8%
+PE 1.10          -5.5%  -11.0%  -22.0%
+Cobert. 2.41    -12.1%  -24.1%  -48.2%
+Titul. 2.78     -13.9%  -27.8%  -55.6%
+Si L supera 1/0.2 = 5, una caída de 20% agota el patrimonio: 5.0
+rend. 0.5%/trim., entradas +1.13% → neto x2.29 (solo rend. x1.29)
+rend. 1.5%/trim., entradas +0.14% → neto x2.29 (solo rend. x2.14)
+rend. 2.5%/trim., entradas -0.84% → neto x2.29 (solo rend. x3.52)
+T1: pendiente  30.0, límite  10.0, pagado  10.0 ( 33.3% a prorrata)
+T2: pendiente  20.0, límite   9.0, pagado   9.0 ( 45.0% a prorrata)
+T3: pendiente  11.0, límite   8.1, pagado   8.1 ( 73.6% a prorrata)
+T4: pendiente   2.9, límite   7.3, pagado   2.9 (100.0% a prorrata)
+Se tardó 4 trimestres en pagar la solicitud de 30

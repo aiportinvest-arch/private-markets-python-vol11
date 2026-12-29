@@ -1,0 +1,19 @@
+100 USD puestos a 1,300 wones por dólar (miles de wones, inventado)
+ USD vuelta  tipo salida | en wones = en dólares + cambiario
+      90     1,200 |  -22,000 =  -13,000 +   -9,000
+      90     1,300 |  -13,000 =  -13,000 +       +0
+      90     1,450 |     +500 =  -13,000 +  +13,500
+     100     1,200 |  -10,000 =       +0 +  -10,000
+     100     1,300 |       +0 =       +0 +       +0
+     100     1,450 |  +15,000 =       +0 +  +15,000
+     115     1,200 |   +8,000 =  +19,500 +  -11,500
+     115     1,300 |  +19,500 =  +19,500 +       +0
+     115     1,450 |  +36,750 =  +19,500 +  +17,250
+
+Pérdida en dólares con ganancia en wones, o al revés
+  vuelven 90 USD, tipo 1,450: dólares -13,000 / wones +500
+
+Varias llamadas y repartos: neto en dólares +25,
+  neto en wones +38,950 miles
+  Todo al tipo medio de las llamadas 1,307.0: +32,675 miles de wones
+  La diferencia +6,275 sale de los tipos por fecha

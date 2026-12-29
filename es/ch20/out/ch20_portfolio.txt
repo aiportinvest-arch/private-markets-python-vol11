@@ -1,0 +1,30 @@
+PRESET (aporte r, crecimiento g, vida L, forma de reparto B)
+  pe      r=0.25  g=0.12  L=10  B=2.5
+  vc      r=0.25  g=0.15  L=12  B=3
+  credit  r=0.3  g=0.08  L=6  B=2
+  real    r=0.25  g=0.09  L=9  B=2.5
+  sec     r=0.35  g=0.11  L=7  B=2
+
+[portfolio] compromiso 1,000, pesos 40/10/25/15/10, 18 años
+ repar. máx. inv.  fondo recup. año 18 (ac.+valor)  valor máx.
+ 1 a     699.2  A3   A7             502.6      813.9
+ 3 a     619.2  A4   A8             502.6      768.1
+ 5 a     513.9  A5   A9             502.6      678.2
+
+[rebalance] objetivo 500, 12 años, múltiplo 100%
+ tipo     anual     valor  pendiente  acum.  exposición/valor
+ pe          98.9    500     189     1187     138%
+ vc          60.7    500     116      728     123%
+ credit     214.0    500     313     2568     163%
+ real       121.0    500     231     1452     146%
+ sec        162.5    500     189     1950     138%
+
+PE con múltiplo 130%: anual 128.6, valor 650,
+  pendiente 246, exposición 138%
+
+[lab] compromiso 500, 16 años: máx. inmovilizado / vuelve >= 0
+ pe         374  A8
+ vc         414  A8
+ credit     321  A6
+ real       360  A7
+ sec        365  A6

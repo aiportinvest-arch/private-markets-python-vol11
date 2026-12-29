@@ -1,0 +1,13 @@
+1) Mismo activo: correlación con el mercado
+   traspaso 1.00: mismo trim.  0.84, +1 -0.08
+   traspaso 0.50: mismo trim.  0.75, +1  0.26
+   traspaso 0.25: mismo trim.  0.60, +1  0.37
+2) real 0.5: rango de correlaciones móviles de 8t (40t)
+   33 ventanas: mín. -0.03, máx. 0.78, total 0.57
+3) pares mínimos: min(8, max(5, floor(ventana x 0.7)))
+   ventana 20, 6 pares (mín. 8): vacía
+   ventana 20, 8 pares (mín. 8): -0.76
+   ventana  8, 5 pares (mín. 5): -0.75
+   ventana  8, 4 pares (mín. 5): vacía
+4) pesos 40·25·15·10·10: HHI 0.265 (2650 pts),
+   número efectivo 3.8

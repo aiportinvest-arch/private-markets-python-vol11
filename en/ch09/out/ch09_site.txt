@@ -1,0 +1,16 @@
+[Form PF 2013Q1~2025Q4, 52 quarters]
+  hedge funds 9,858, gross 14,417B, net 5,992B, borrowing 54.7%
+  lev.c → hedge funds 55%, private equity 6%
+  gross÷net: abs 2.78x, hf 2.41x, re 1.29x, oth 1.15x, pe 1.10x, vc 1.04x
+  hedge funds 2013Q1 1.83x → 2025Q4 2.41x
+  Top 10   2013Q1   8.5% → 2025Q4   8.2%
+  Top 25   2013Q1  14.7% → 2025Q4  13.8%
+  Top 50   2013Q1  21.7% → 2025Q4  19.8%
+  Top 250  2013Q1  48.0% → 2025Q4  41.9%
+  Top 500  2013Q1  62.4% → 2025Q4  55.3%
+  hf net assets x2.29, per year (12 yrs) 7.2%, per year (12.75 yrs) 6.7%
+  pe net assets x5.79, per year (12 yrs) 15.8%, per year (12.75 yrs) 14.8%
+  derivatives/net, hedge funds 2013Q1 396% → 2025Q4 408%, private equity 1.7%
+  Form D domicile (2025Q2~2026Q1, 1,537 filings):
+    Delaware 68.6%, Cayman Islands 20.0%, Texas 1.2%
+  perf.json type buckets: ['buyout', 'growth', 'vc', 'credit', 'real', 'sec', 'all']

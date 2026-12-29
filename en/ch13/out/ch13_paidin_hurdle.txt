@@ -1,0 +1,15 @@
+Made-up call schedule (start of year): y1 22, y2 22, y3 22, y4 22, y5 2, y6 2, y7 2, y8 2, y9 2, y10 2
+Total paid in 100.0
+
+Hurdle, screen formula (100 compounded 10 years):  115.9
+Hurdle, on paid-in money from each call date:       85.7
+
+Carry first appears at: screen 2.699x, paid-in 2.322x
+
+  gross | screen:  carry     net | paid-in: carry     net
+  2.0x |      0.0   1.600x     |      0.0   1.600x
+  2.2x |      0.0   1.760x     |      0.0   1.760x
+  2.4x |      0.0   1.920x     |      6.3   1.857x
+  2.7x |      0.1   2.159x     |     23.2   1.928x
+  3.0x |     24.1   2.159x     |     28.0   2.120x
+  3.5x |     36.0   2.440x     |     36.0   2.440x

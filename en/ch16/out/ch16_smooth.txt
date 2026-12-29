@@ -1,0 +1,15 @@
+true volatility 30%, one path
+  daily returns x sqrt(252): 29.6%
+  18 quarterly changes x 2 : 36.1%
+  pass-through 1.00: vol 36.1%, max drawdown -52.1%
+  pass-through 0.50: vol 16.4%, max drawdown -40.5%
+  pass-through 0.25: vol  8.5%, max drawdown -31.9%
+
+2,000 paths, 5th, 50th, 95th percentile of the estimate
+  daily x √252     29.0%  30.0%  31.0%
+  quarterly x 2    21.3%  30.3%  39.8%
+  appraisal x 2     5.6%   9.2%  14.5%
+  market vs appraised volatility (median): 3.3x
+
+Same true volatility, 5 names; times ranked
+lowest volatility: [386, 385, 421, 381, 427]

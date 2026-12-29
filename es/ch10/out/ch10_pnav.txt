@@ -1,0 +1,16 @@
+trim.    n mediana media  bajo1
+2022Q3   20  0.853 0.843    17
+2024Q2   20  1.030 1.091     8
+2025Q3   20  0.829 0.959    14
+2026Q3   20  0.769 0.870    16
+frase de pantalla: media -13.0%, 16 de 20 con descuento
+las tres más bajas: PSEC 0.39, FSK 0.60, NMFC 0.65
+las tres más altas: HTGC 1.37, CSWC 1.39, MAIN 1.61
+VL por acción a menos de 10% del máximo: 13/20, la más baja TCPC -60.7%
+excluida, sin valor del primer trimestre: FSK
+19 emisores, caída: índice de precio -19.4%, índice de VL -11.1%
+0 trim. después, corr. 0.236 (pares 342)
+1 trim. después, corr. 0.276 (pares 323)
+2 trim. después, corr. 0.247 (pares 304)
+3 trim. después, corr. 0.182 (pares 285)
+4 trim. después, corr. 0.084 (pares 266)

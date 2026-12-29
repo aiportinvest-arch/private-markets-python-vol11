@@ -1,0 +1,12 @@
+EXAMPLE  hallado en la línea 280
+tms      hallado en la línea 283
+cfCalc   hallado en la línea 284
+xirr     hallado en la línea 293
+filas de ejemplo 6 valor 700 fecha 2025-12-31
+valor  TVPI(py)  TIR(py)     TIR(js)     dif.
+  600  1.5000   9.104715%   9.104715%  0.0e+00
+       en pantalla: TVPI 1.50x  TIR 9.1%
+  700  1.6429  11.057069%  11.057069%  0.0e+00
+       en pantalla: TVPI 1.64x  TIR 11.1%
+  800  1.7857  12.833388%  12.833388%  0.0e+00
+       en pantalla: TVPI 1.79x  TIR 12.8%

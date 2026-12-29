@@ -1,0 +1,16 @@
+TVPI 1.643  DPI 0.643  RVPI 1.000  IRR  11.06%  base (valor 700)
+TVPI 1.500  DPI 0.643  RVPI 0.857  IRR   9.10%  valor 600
+TVPI 1.786  DPI 0.643  RVPI 1.143  IRR  12.83%  valor 800
+TVPI 1.643  DPI 0.643  RVPI 1.000  IRR  12.37%  pagos 1 año antes
+TVPI 1.643  DPI 0.643  RVPI 1.000  IRR  10.08%  pagos 1 año después
+TVPI 0.643  DPI 0.643  RVPI 0.000  IRR -12.29%  valor 0
+TVPI 1.000  DPI 0.000  RVPI 1.000  IRR   0.00%  sin pagos
+TVPI 0.000  DPI 0.000  RVPI 0.000  IRR   None  sin pagos, valor 0
+
+año de 365.25 días 11.0571%  365 días 11.0491%
+flujo con dos raíces  r=0.05  VAN -0.6810
+flujo con dos raíces  r=0.10  VAN -0.0006
+flujo con dos raíces  r=0.15  VAN +0.1891
+flujo con dos raíces  r=0.20  VAN +0.0010
+flujo con dos raíces  r=0.25  VAN -0.4777
+xirr del flujo con dos raíces: None

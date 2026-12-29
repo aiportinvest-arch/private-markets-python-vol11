@@ -1,0 +1,21 @@
+Opciones al 2026-11-19 · subyacentes: 94
+
+tab    núm.  iv30 máx.     rango iv30   sesgo  plazos sube
+credit   21  PSEC   74.8%   14.6~ 74.8%    2    12    4
+pe       10  OWL    46.9%   30.0~ 46.9%    9     9    4
+vc        2  TPVG   63.4%   22.1~ 63.4%    0     1    1
+hf        4  MNA    40.3%   23.6~ 40.3%    0     2    1
+real     56  TRTX   52.1%    0.0~ 52.1%   23    48   19
+sec       3  STEP   51.3%   34.7~ 51.3%    2     2    0
+
+iv30 = 0: ARI, AMT
+Lista de crédito privado sin valor por vencimiento: 9
+  OBDC, FSK, GBDC, PSEC, BBDC, NMFC, MFIC, TCPC, SLRC
+
+ARCC iv30 15.8%, ATM por vencimiento (días: valor)
+  30 d: 17.85%, 58 d: 17.97%, 121 d: 18.82%
+  184 d: 19.41%, 211 d: 21.11%, 429 d: 20.50%
+  días entre vencimientos: [28, 63, 63, 27, 218]
+
+Fondos VC: total 2,534, suma de barras 2,518
+  año con más vencimientos: 2027 (441 fondos)

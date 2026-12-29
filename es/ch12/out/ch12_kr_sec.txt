@@ -1,0 +1,23 @@
+datos de sociedades al 2026-07-31 / fondo de fondos al 2025-12-31
+sociedades 2534 con objetivo secundario 221  comprometido 4.058 billones KRW
+año  total secundar.  por núm. por monto
+2020   184        7      3.8%      1.7%
+2021   365       36      9.9%      4.2%
+2022   348       27      7.8%      3.2%
+2023   277       23      8.3%      8.1%
+2024   267       40     15.0%     11.0%
+2025   310       34     11.0%      9.0%
+2026   204       23     11.3%      6.0%
+2026 es un año parcial, solo hasta 2026-07-31
+2024: secundarias 40 ÷ 0.150 = 267 / total real 267
+clases de objetivo (top 8: número, billones KRW):
+  해당없음        2248  66.722
+  Secondary    221   4.058
+  M&A           28   1.428
+  해외진출          19   0.887
+  테일엔드          11   0.159
+  LP지분유동화        4   0.115
+  재간접펀드          3   0.307
+objetivos cercanos a secundarios pero aparte: 테일엔드 11, LP지분유동화 4 → sumados 236
+gestoras con más sociedades secundarias (top 3): 에이아이피벤처파트너스 13, 유니온투자파트너스 7, 케이비인베스트먼트 6
+las 10 primeras tienen 56 sociedades = del total secundario 25.3%

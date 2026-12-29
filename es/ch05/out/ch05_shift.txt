@@ -1,0 +1,13 @@
+cambio        mín  vuelve  TVPI a16   DPI a16
+base         -74.9     8       1.63      1.63
+crec. -5pp   -75.9     8       1.33      1.33
+crec. +5pp   -73.8     7       1.99      1.99
+ritmo -10pp  -58.1     8       1.56      1.56
+ritmo +10pp  -85.0     7       1.69      1.69
+vida -3 a.   -66.7     6       1.38      1.38
+vida +3 a.   -80.8     9       1.91      1.91
+
+calls en el código 0.0  total aportado real 96.9
+r = 0.00 queda en el mínimo 5% -> mínimo -26.3
+r = 1.00 queda en el tope 80% -> mínimo -98.4
+compromiso 100 mín -74.9  compromiso 500 mín -374.5

@@ -1,0 +1,16 @@
+TVPI 1.643  DPI 0.643  RVPI 1.000  IRR  11.06%  base (value 700)
+TVPI 1.500  DPI 0.643  RVPI 0.857  IRR   9.10%  value 600
+TVPI 1.786  DPI 0.643  RVPI 1.143  IRR  12.83%  value 800
+TVPI 1.643  DPI 0.643  RVPI 1.000  IRR  12.37%  payouts 1 yr earlier
+TVPI 1.643  DPI 0.643  RVPI 1.000  IRR  10.08%  payouts 1 yr later
+TVPI 0.643  DPI 0.643  RVPI 0.000  IRR -12.29%  value 0
+TVPI 1.000  DPI 0.000  RVPI 1.000  IRR   0.00%  no payouts
+TVPI 0.000  DPI 0.000  RVPI 0.000  IRR   None  no payouts, value 0
+
+year 365.25 days 11.0571%  365 days 11.0491%
+two-root flow  r=0.05  NPV -0.6810
+two-root flow  r=0.10  NPV -0.0006
+two-root flow  r=0.15  NPV +0.1891
+two-root flow  r=0.20  NPV +0.0010
+two-root flow  r=0.25  NPV -0.4777
+xirr of the two-root flow: None

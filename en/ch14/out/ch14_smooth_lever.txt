@@ -1,0 +1,9 @@
+path                  vol   worst    max dd  down  low 5%
+Assets as is        14.2%  -15.5%  -28.7%   37%   -9.4%
+Smoothed by marks    5.6%   -5.2%  -14.9%   22%   -3.8%
+Borrowing 1.10x     15.6%  -17.2%  -31.8%   37%  -10.4%
+Borrowing 2.41x     34.2%  -38.9%  -63.8%   41%  -24.0%
+Borrowing 2.78x     39.5%  -45.0%  -70.3%   41%  -27.9%
+
+quant equals numpy.quantile(linear): True
+Lag-1 autocorrelation  assets as is +0.03, smoothed +0.78

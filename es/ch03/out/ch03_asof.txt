@@ -1,0 +1,27 @@
+16 fuentes, generadas el 2026-11-19
+
+tab  fuentes  fecha más antigua ~ más reciente  días
+pe       13   2025-06-30 (calstrs) ~ 2026-11-19 (opt   )  507
+vc        8   2025-06-30 (calstrs) ~ 2026-11-19 (dart  )  507
+hf        5   2025-12-31 (formpf ) ~ 2026-11-17 (rate  )  321
+credit   12   2025-06-30 (calstrs) ~ 2026-11-19 (opt   )  507
+real      8   2025-06-30 (calstrs) ~ 2026-11-19 (ecos  )  507
+sec       5   2025-06-30 (calstrs) ~ 2026-11-17 (rate  )  505
+tools     1   2026-11-17 (idx    ) ~ 2026-11-17 (idx   )    0
+fuentes usadas por las seis pestañas de tipo: ['formd', 'rate']
+
+Resumen PE, dos líneas: 2025Q4(2025-12-31) y 2026-11-17: 321 días
+
+fecha de la tabla frente a la que anota cada archivo
+  formpf    tabla 2025Q4      archivo 2025Q4      igual
+  formd     tabla 2026Q1      archivo 2026Q1      igual
+  secfin    tabla 2026-09-30  archivo 2026-09-30  igual
+  fscnav    tabla 2026-11-17  archivo 2026-11-17  igual
+  kofia     tabla 20261031    archivo 20261031    igual
+  kvic      tabla 2025-12-31  archivo 2025-12-31  igual
+  kvic(vt)  tabla 2025-12-31  archivo 2026-07-31  distinta
+  mkt       tabla 2026-11-19  archivo 2026-11-17  distinta
+  opt       tabla 2026-11-19  archivo 2026-11-19  igual
+  dart      tabla 2026-11-19  archivo 2026-11-19  igual
+  idx       tabla 2026-11-17  archivo 2026-11-17  igual
+  rate      tabla 2026-11-17  el archivo de tasas no fecha; último trimestre 2026Q4

@@ -1,0 +1,16 @@
+[Form PF 2013Q1~2025Q4, 52 trimestres]
+  cobertura 9,858 fondos, bruto 14,417B, neto 5,992B, deuda 54.7%
+  lev.c → cobertura 55%, capital privado 6%
+  bruto÷neto: abs 2.78x, hf 2.41x, re 1.29x, oth 1.15x, pe 1.10x, vc 1.04x
+  cobertura 2013Q1 1.83x → 2025Q4 2.41x
+  Top 10   2013Q1   8.5% → 2025Q4   8.2%
+  Top 25   2013Q1  14.7% → 2025Q4  13.8%
+  Top 50   2013Q1  21.7% → 2025Q4  19.8%
+  Top 250  2013Q1  48.0% → 2025Q4  41.9%
+  Top 500  2013Q1  62.4% → 2025Q4  55.3%
+  hf patrimonio x2.29, anual (12 años) 7.2%, anual (12.75 años) 6.7%
+  pe patrimonio x5.79, anual (12 años) 15.8%, anual (12.75 años) 14.8%
+  derivados/neto, cobertura 2013Q1 396% → 2025Q4 408%, capital privado 1.7%
+  Lugar de constitución (2025Q2~2026Q1, 1,537):
+    Delaware 68.6%, Cayman Islands 20.0%, Texas 1.2%
+  casillas de perf.json: ['buyout', 'growth', 'vc', 'credit', 'real', 'sec', 'all']

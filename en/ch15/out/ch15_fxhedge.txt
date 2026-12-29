@@ -1,0 +1,25 @@
+Rate quarters 2020Q1~2026Q4 (28)
+Quarters where gap != US 3m - CD 91d: none
+
+last 6 quarters  US 3m    CD 91d   gap
+  2025Q3      4.263    2.528  +1.735
+  2025Q4      3.860    2.699  +1.161
+  2026Q1      3.692    2.768  +0.924
+  2026Q2      3.731    2.852  +0.879
+  2026Q3      3.944    3.012  +0.932
+  2026Q4      4.237    3.295  +0.942
+Quarters with a negative gap (hedging pays) 10: 2020Q1 ~ 2022Q2
+Highest quarter 2024Q2 1.877pp
+Curve slope, same quarter: US 10y-2y +0.36pp, Korea 10y-3y +0.31pp
+
+Latest gap 0.942pp -> slider default 0.9pp
+  slider value 0.900pp: a year  7.20, 3y 21.60, drag 0.720%
+  data value   0.942pp: a year  7.54, 3y 22.61, drag 0.754%
+
+Annual cost by hedge ratio (assets 1,000, gap = slider value)
+    0%:   0.0
+   50%:   4.5
+   80%:   7.2
+  100%:   9.0
+
+Unused calculation: 3-year gain at 9% 295.0, less hedge cost 273.4 (7.3% cut)

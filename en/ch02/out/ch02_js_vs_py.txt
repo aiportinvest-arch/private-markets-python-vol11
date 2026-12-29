@@ -1,0 +1,9 @@
+type     r    g    L    B  | low (year)     positive  12y cum  vs JS
+pe     0.25 0.12  10  2.5 |   -74.9 ( 4)  yr     8     +60.7  0.0e+00
+vc     0.25 0.15  12  3.0 |   -82.7 ( 4)  yr     8    +123.6  0.0e+00
+credit 0.30 0.08   6  2.0 |   -64.2 ( 3)  yr     6     +18.7  0.0e+00
+real   0.25 0.09   9  2.5 |   -72.1 ( 4)  yr     7     +37.2  0.0e+00
+sec    0.35 0.11   7  2.0 |   -72.9 ( 3)  yr     6     +33.9  0.0e+00
+'y <= 6 ?' found at lines: [390, 597]
+'y < 6 ?' found at lines: [862]
+times the ramp array [1, 1.32, 2, 2, 2] appears: 3

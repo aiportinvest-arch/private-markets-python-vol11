@@ -1,0 +1,19 @@
+$100 put in at 1,300 won per dollar (unit: 1,000 won, made up)
+ USD back  exit rate | won result = USD result + FX part
+      90     1,200 |  -22,000 =  -13,000 +   -9,000
+      90     1,300 |  -13,000 =  -13,000 +       +0
+      90     1,450 |     +500 =  -13,000 +  +13,500
+     100     1,200 |  -10,000 =       +0 +  -10,000
+     100     1,300 |       +0 =       +0 +       +0
+     100     1,450 |  +15,000 =       +0 +  +15,000
+     115     1,200 |   +8,000 =  +19,500 +  -11,500
+     115     1,300 |  +19,500 =  +19,500 +       +0
+     115     1,450 |  +36,750 =  +19,500 +  +17,250
+
+Lost in dollars but gained in won, or the reverse
+  back $90, rate 1,450: USD -13,000 / won +500
+
+Many calls and distributions: net USD +25,
+  net won +38,950 thousand
+  All at the average call rate 1,307.0: +32,675 thousand won
+  Gap +6,275 thousand won comes from dated rates

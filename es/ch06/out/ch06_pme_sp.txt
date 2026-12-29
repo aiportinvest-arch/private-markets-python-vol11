@@ -1,0 +1,11 @@
+índice 41 puntos  2016-12-30 a 2026-11-17  inicio 100.0  final 327.87
+condición "sp500" in tl (build.py 138) -> False / máximo 341.77
+KS-PME 0.8562  Direct Alpha -3.35%  valor 600
+KS-PME 0.9241  Direct Alpha -1.69%  valor 700
+KS-PME 0.9919  Direct Alpha -0.17%  valor 800
+KS-PME 0.9241  Direct Alpha -1.69%  interpolación lineal
+KS-PME 0.8626  Direct Alpha -3.14%  dividendo supuesto 1.5%
+primer aporte 2016-06-30: fuera del rango del índice -> no se calcula
+
+2019-03-31 índice 126.70 -> 2025-12-31 índice 305.76  13.93% anual (6.75 años)
+punto medio de los dos primeros: log 102.728  lineal 102.765

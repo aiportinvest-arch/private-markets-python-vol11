@@ -1,0 +1,34 @@
+Form PF 2013Q1~2025Q4, 52 quarters (as of 2025Q4)
+
+type             vol   worst qtr  max dd  down qtr   n
+Private equity    14.7%    -2.2%    -2.4%     27%   51
+Venture           30.4%    -1.6%    -1.8%     14%   51
+Hedge funds        6.6%    -8.5%    -8.5%     24%   51
+Real estate       12.1%    -3.3%    -4.7%     22%   51
+Securitized       14.8%   -10.3%   -10.3%     14%   51
+Other private     13.1%    -7.6%   -15.4%     37%   51
+
+type             zero qtrs  best qtr   Q4 avg  Q1-3 avg
+Private equity     4  2021Q4  34.6%     14.1%    0.2%
+Venture           18  2025Q4  55.7%     30.2%    0.4%
+Hedge funds        0  2013Q4   8.9%      1.4%    1.8%
+Real estate       14  2020Q4  21.5%     11.5%    0.1%
+Securitized       14  2024Q4  40.7%      9.5%    0.6%
+Other private      0  2013Q4  23.6%     10.0%   -0.1%
+
+type             gross    net gr/net  borrow  assets-10%
+Private equity    9334   8523  1.10x    5.7%   -11.0%
+Venture            705    679  1.04x    0.6%   -10.4%
+Hedge funds      14417   5992  2.41x   54.7%   -24.1%
+Real estate       1257    972  1.29x   18.9%   -12.9%
+Securitized       1207    434  2.78x   48.7%   -27.8%
+Other private     2278   1986  1.15x    6.3%   -11.5%
+(gross and net assets are Form PF tables 2.1 and 2.3 as published)
+
+gross/net guessed from borrowing = 1/(1-borrowing)
+  Private equity   guess  1.06x  actual  1.10x
+  Venture          guess  1.01x  actual  1.04x
+  Hedge funds      guess  2.21x  actual  2.41x
+  Real estate      guess  1.23x  actual  1.29x
+  Securitized      guess  1.95x  actual  2.78x
+  Other private    guess  1.07x  actual  1.15x

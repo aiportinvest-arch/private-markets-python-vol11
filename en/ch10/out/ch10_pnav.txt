@@ -1,0 +1,16 @@
+qtr      n  median  mean  below1
+2022Q3   20  0.853 0.843    17
+2024Q2   20  1.030 1.091     8
+2025Q3   20  0.829 0.959    14
+2026Q3   20  0.769 0.870    16
+screen line: mean -13.0%, 16 of 20 at a discount
+lowest three: PSEC 0.39, FSK 0.60, NMFC 0.65
+highest three: HTGC 1.37, CSWC 1.39, MAIN 1.61
+NAV/share within 10% of peak: 13/20, deepest TCPC -60.7%
+left out, no first-quarter value: FSK
+19 names, drawdown: price index -19.4%, NAV index -11.1%
+0 qtr later, corr 0.236 (pairs 342)
+1 qtr later, corr 0.276 (pairs 323)
+2 qtr later, corr 0.247 (pairs 304)
+3 qtr later, corr 0.182 (pairs 285)
+4 qtr later, corr 0.084 (pairs 266)

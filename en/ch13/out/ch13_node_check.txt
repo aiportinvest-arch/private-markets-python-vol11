@@ -1,0 +1,29 @@
+Cut pages.js lines 366-368 (3 lines)
+Constants: ['0.95']
+
+ gross hurdle c-up  |  node net   |  Python net
+  1.5x   0%  on  |    1.1600x  |    1.1600x
+  1.5x   0% off  |    1.1600x  |    1.1600x
+  1.5x   8%  on  |    1.2000x  |    1.2000x
+  1.5x   8% off  |    1.2000x  |    1.2000x
+  2.0x   0%  on  |    1.4800x  |    1.4800x
+  2.0x   0% off  |    1.4800x  |    1.4800x
+  2.0x   8%  on  |    1.6000x  |    1.6000x
+  2.0x   8% off  |    1.6000x  |    1.6000x
+  2.7x   0%  on  |    1.9280x  |    1.9280x
+  2.7x   0% off  |    1.9280x  |    1.9280x
+  2.7x   8%  on  |    2.1589x  |    2.1589x
+  2.7x   8% off  |    2.1598x  |    2.1598x
+  3.0x   0%  on  |    2.1200x  |    2.1200x
+  3.0x   0% off  |    2.1200x  |    2.1200x
+  3.0x   8%  on  |    2.1589x  |    2.1589x
+  3.0x   8% off  |    2.3518x  |    2.3518x
+  3.5x   0%  on  |    2.4400x  |    2.4400x
+  3.5x   0% off  |    2.4400x  |    2.4400x
+  3.5x   8%  on  |    2.4400x  |    2.4400x
+  3.5x   8% off  |    2.6718x  |    2.6718x
+
+20 combinations, largest difference 0.00e+00
+screen 1.60x  computed 1.6000x  -> match
+screen 2.16x  computed 2.1589x  -> match
+screen 2.35x  computed 2.3518x  -> match

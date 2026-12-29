@@ -1,0 +1,37 @@
+1) Valores base (comp. 100, 12 años, 25% año 1, crec. 10%, vida 10, forma 2.5)
+   año  llam.  rep.     valor    acum. pendiente
+     1   25.0    0.0      25.0   -25.0  75.0
+     2   24.8    0.5      51.8   -49.3  50.2
+     3   25.1    2.8      79.3   -71.6  25.1
+     4   12.6    8.8      90.9   -75.3  12.6
+     5    6.3   17.7      88.6   -63.9   6.3
+     6    3.1   27.2      73.4   -39.9   3.1
+     7    0.0   33.1      47.7    -6.8   3.1
+     8    0.0   30.0      22.4    23.2   3.1
+     9    0.0   18.9       5.7    42.2   3.1
+    10    0.0    6.3       0.0    48.5   3.1
+    11    0.0    0.0       0.0    48.5   3.1
+    12    0.0    0.0       0.0    48.5   3.1
+  Fondo año 4 -75.3, acum. positivo año 8, año 10 48.5, nunca pedido 3.1
+
+2) Perfil A: comp. 20 mill. wones (1 = 200 mil); en 10 mil wones
+  base       fondo a4  -1,506  positivo año 8   año 10    +970
+  crec. 0%   fondo a4  -1,545  positivo nunca   año 10      +0
+  crec. 5%   fondo a4  -1,526  positivo año 8   año 10    +437
+  crec. 15%  fondo a4  -1,485  positivo año 7   año 10  +1,616
+  forma 1    fondo a3  -1,079  positivo año 6   año 10    +495
+  forma 4    fondo a4  -1,692  positivo año 9   año 10  +1,300
+
+3) Perfil C: comp. 50 mill. wones (1 = 500 mil), gastos 1,000 (10 mil)
+  año  1 neto  -1,250  acum.  -1,250  no
+  año  2 neto  -1,213  acum.  -2,463  no
+  año  3 neto  -1,116  acum.  -3,579  no
+  año  4 neto    -187  acum.  -3,766  no
+  año  5 neto    +570  acum.  -3,196  en parte
+  año  6 neto  +1,202  acum.  -1,994  sí
+  año  7 neto  +1,656  acum.    -338  sí
+  año  8 neto  +1,501  acum.  +1,162  sí
+  año  9 neto    +947  acum.  +2,110  en parte
+  año 10 neto    +314  acum.  +2,424  en parte
+  Año en que llega la mitad de todas las distribuciones: 7
+  Valor del año 5: 88.6 → 4,431, con 10% menos 3,988, con 20% 3,544

@@ -1,0 +1,15 @@
+as of 2026-11-17 months 61 2021-11 ~ 2026-11
+2021-11 real+special 240.3tn, private total 508.9tn, public 319.1tn
+        overview way 47.22% | private-vs-public way 42.96%
+2025-11 real+special 346.0tn, private total 758.8tn, public 620.1tn
+        overview way 45.60% | private-vs-public way 35.82%
+2026-11 real+special 366.6tn, private total 820.5tn, public 791.9tn
+        overview way 44.68% | private-vs-public way 31.64%
+private-vs-public way, peak 50.58% (2022-09)
+blank months in the two lines: 0
+real estate: latest 199.8tn, a year ago 189.6tn, 1-year change +5.4%
+special assets: latest 166.7tn, a year ago 156.4tn, 1-year change +6.6%
+what-if: last month's special assets blank, private-vs-public 20.15% (was 31.64%)
+Form PF 2025Q3: 4,736 funds, NAV 883B, GAV 1,127B, debt/GAV 14.8%
+Form PF 2025Q4: 4,948 funds, NAV 972B, GAV 1,257B, debt/GAV 18.9%
+GAV/NAV 1.293x, 1.233x if debt were the only liability, non-debt liabilities 3.8% of GAV

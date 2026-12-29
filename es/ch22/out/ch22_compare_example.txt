@@ -1,0 +1,18 @@
+1) Flujos de ejemplo (inventados; negativo = llamada)
+  19-03 -250, 20-06 -250, 21-06 -200, 22-06 +100, 23-06 +150, 24-06 +200
+  Valor 700 (2025-12-31)
+  Aportado 700, repartos 450, TVPI 1.64x, DPI 0.64x, RVPI 1.00x, IRR 11.1%
+
+2) Índice: quarter-end, first = 100, 2016-12-30 ~ 2026-11-17, 41 trimestres
+  Aportes al índice 1473.9, repartos 662.0 + valor 700 = 1362.0
+  KS-PME 0.92x, Direct Alpha -1.7%
+  frente a  4.00% anual fijo: KS-PME 1.36x
+  frente a  8.00% anual fijo: KS-PME 1.14x
+  frente a 10.00% anual fijo: KS-PME 1.05x
+  frente a 11.05% anual fijo: KS-PME 1.00x
+  frente a 12.00% anual fijo: KS-PME 0.96x
+
+3) CalPERS buyout, añadas 2019–21, n=71 (asof 2026-03-31, 25% / 50% / 75%)
+  IRR  ejem.  11.06  cuartil 5.65 / 10.60 / 13.80  → 50~75%
+  TVPI ejem.   1.64  cuartil 1.18 / 1.37 / 1.59  → sobre 75%
+  DPI  ejem.   0.64  cuartil 0.10 / 0.36 / 0.65  → 50~75%

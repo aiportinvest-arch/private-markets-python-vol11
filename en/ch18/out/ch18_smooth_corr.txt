@@ -1,0 +1,13 @@
+1) Same asset, market vs appraised: correlation with market
+   pass-through 1.00: same q  0.84, next q -0.08
+   pass-through 0.50: same q  0.75, next q  0.26
+   pass-through 0.25: same q  0.60, next q  0.37
+2) true 0.5: range of rolling 8-quarter correlations (40q)
+   33 windows: min -0.03, max 0.78, full 0.57
+3) minimum pairs: min(8, max(5, floor(window x 0.7)))
+   window 20, 6 pairs (need 8): blank
+   window 20, 8 pairs (need 8): -0.76
+   window  8, 5 pairs (need 5): -0.75
+   window  8, 4 pairs (need 5): blank
+4) weights 40·25·15·10·10: HHI 0.265 (2650 pts),
+   effective number 3.8

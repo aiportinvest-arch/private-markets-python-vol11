@@ -1,0 +1,18 @@
+As of 2026-11-17 / quarters 2022Q1 ~ 2026Q3
+
+[P/NAV] basket latest -13.0% · discount 16/20
+  median latest -23.1% · range -61.2% ~ +60.9%
+  low z SLRC  latest  -35.0%  mean  -18.3%  z -2.1
+  low z NMFC  latest  -35.2%  mean  -11.8%  z -2.1
+  low z PSEC  latest  -61.2%  mean  -41.8%  z -1.6
+  names with z < -1: 10
+
+[ETF] 756 days; tab ETF basket corr TE cum. gap
+  credit BIZD  BDC   0.97    4.3%    +3.5%
+  pe     PSP   MGR   0.90   11.1%   -13.2%
+  vc     ARKVX VC    0.05   36.6%   +82.0%
+  hf     QAI   HF    0.18    8.9%    +6.0%
+  real   IGF   REAL  0.80    7.6%   +13.6%
+  sec    PSP   SEC   0.79   13.2%    -0.1%
+
+Days with zero return: {'BDC': 1, 'MGR': 0, 'VC': 48, 'SEC': 7}

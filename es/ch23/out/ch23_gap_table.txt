@@ -1,0 +1,28 @@
+1) GAPN = 5, 6 pestañas → 5 + 3 filas comunes
+  pestaña         En blanco        Sustituto    Solo derivado  No se construye  total
+  pe                      5                1                0                2      8
+  vc                      5                1                1                1      8
+  hf                      5                2                0                1      8
+  credit                  3                3                1                1      8
+  real                    4                1                1                2      8
+  sec                     3                3                1                1      8
+  total                  25               11                4                8     48
+  Filas propias, sin las 3 comunes: {'blank': 19, 'none': 2, 'derived': 4, 'proxy': 5} = 30
+  Pestañas con clave de fila 6: ninguna (GAPN ok)
+
+2) Filas con estado distinto según el idioma: ninguna
+
+3) Filas comunes
+  1. Números de ejemplo en todas las herramientas [Sustituto] Son ejemplos inventados, no valores de f…
+  2. Herramienta de coste de cobertura cambiaria [En blanco] No forma parte de esta primera versión (…
+  3. Bases de datos de pago [No se construye] No se usan. Solo datos públicos y sus pr…
+  Pantalla agrupada con la vista fxhedge: ['ratehub'] / función definida: True
+  vista: 'Coste de cobertura cambiaria', pantalla: 'Tasas y regímenes'
+  Pantallas de herramientas: ['calc', 'pme', 'fees', 'commit', 'guide']
+
+4) Palabras del motivo en las 30 filas propias (primer grupo)
+  pago/miembros    5 filas: pe1 vc1 vc5 hf1 real1
+  no se construye  2 filas: pe2 real3
+  sin recopilar    9 filas: pe3 pe4 pe5 hf3 hf4 credit4 real5 sec1 sec5
+  sin categoría    9 filas: vc2 hf2 hf5 credit1 credit2 credit3 real2 sec2 sec4
+  muestra/unidad   5 filas: vc3 vc4 credit5 real4 sec3

@@ -1,0 +1,13 @@
+change        low  backyr  TVPI yr16  DPI yr16
+base         -74.9     8       1.63      1.63
+growth -5pp  -75.9     8       1.33      1.33
+growth +5pp  -73.8     7       1.99      1.99
+calls -10pp  -58.1     8       1.56      1.56
+calls +10pp  -85.0     7       1.69      1.69
+life -3 yr   -66.7     6       1.38      1.38
+life +3 yr   -80.8     9       1.91      1.91
+
+calls in screen code 0.0  actual total called 96.9
+r set to 0.00 is held at the floor 5% -> low -26.3
+r set to 1.00 is held at the cap 80% -> low -98.4
+commitment 100 low -74.9  commitment 500 low -374.5

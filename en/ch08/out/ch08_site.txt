@@ -1,0 +1,25 @@
+[Form D 2025Q2~2026Q1] vc: 7,961 filings, total 47.2B, average $5.94M
+[Form D 2025Q2~2026Q1] pe: 4,620 filings, total 181.6B, average $39.30M
+[Form D 2025Q2~2026Q1] hf: 1,537 filings, total 62.1B, average $40.37M
+  PE ÷ VC average sale = 6.6x
+[calpers vc] n=54 n_irr=36 IRR=[7.45, 23.75, 41.375]
+   DPI=[0.0, 0.0, 0.01]
+   mature n=6 IRR=[4.35, 16.0, 22.025]
+   mature DPI=[1.136, 1.483, 2.49]
+   vintage bucket n: ≤2009:3 2010–14:0 2015–18:3 2019–21:0 2022–24:30 2025+:18
+[calstrs vc] n=45 n_irr=45 IRR=[2.53, 8.16, 14.9]
+   DPI=[0.113, 0.959, 1.636]
+   mature n=36 IRR=[2.808, 8.24, 15.01]
+   mature DPI=[0.453, 1.184, 1.769]
+   vintage bucket n: ≤2009:16 2010–14:9 2015–18:7 2019–21:8 2022–24:4 2025+:1
+[stage shares 2004~2025] yearly total min 99.9, max 100.1
+  early 2004  32.5% → 2025  17.7% (d = -14.8pp)
+  mid   2004  30.0% → 2025  38.8% (d = +8.8pp)
+  late  2004  37.5% → 2025  43.6% (d = +6.1pp)
+[partnerships 2026-07-31] 2,534, total fund size KRW 73.7tn
+  last five registration years: 2022:348 2023:277 2024:267 2025:310 2026:204
+[FoF sub-funds] 1,446, lead managers 333
+  top 3: ['한국벤처투자 43', '스마일게이트인베스트먼트 21', '대성창업투자 21']
+[maturity 2026-07-31] of 2,534 total, with a year 2,518
+  most funds 2027: 441, most money 2026: KRW 10.8tn
+  maturing 2026-2028: 1169

@@ -1,0 +1,22 @@
+PE tab, listed managers: window 8, 91 cells, 0 blank,
+  mean 0.57, top KKR-ARES 0.97
+Credit tab, BDC NAV: window 8, 190 cells, 0 blank,
+  mean 0.26, top GBDC-TSLX 0.90
+Types (2021Q1 on): window 20, 15 cells, 0 blank,
+  mean 0.41, top Private equity-Venture 0.87
+  Hedge funds against:
+    Private equity -0.09,
+    Venture -0.06,
+    Real estate -0.20,
+    Securitized -0.22,
+    Other private +0.09
+HHI credit 20 names:  1100 pts, effective  9.1, top 24%
+HHI pe      7 names:  3868 pts, effective  2.6, top 48%
+HHI vc     12 names:   984 pts, effective 10.2, top 20%
+macro pe     MGR  S&P 0.70  gold 0.11  10y -0.08  (756 days)
+macro credit BDC  S&P 0.55  gold 0.08  10y -0.10  (756 days)
+macro vc     VC   S&P 0.10  gold 0.15  10y +0.02  (756 days)
+macro real   REAL S&P 0.59  gold 0.26  10y -0.36  (756 days)
+Sync: 9 US managers vs 20 BDCs, full 0.61
+  11 windows of 8q: first 0.79, low -0.46(2024Q4), last 0.58
+node check KKR-BX: js 0.855708, py 0.855708

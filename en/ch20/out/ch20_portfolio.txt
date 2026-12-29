@@ -1,0 +1,30 @@
+PRESET (call rate r, growth g, life L, distribution shape B)
+  pe      r=0.25  g=0.12  L=10  B=2.5
+  vc      r=0.25  g=0.15  L=12  B=3
+  credit  r=0.3  g=0.08  L=6  B=2
+  real    r=0.25  g=0.09  L=9  B=2.5
+  sec     r=0.35  g=0.11  L=7  B=2
+
+[portfolio] commitment 1,000, weights 40/10/25/15/10, 18 yr
+ split  peak out  trough break  yr18 (cum+value)  peak NAV
+ 1y     699.2  Y3   Y7             502.6      813.9
+ 3y     619.2  Y4   Y8             502.6      768.1
+ 5y     513.9  Y5   Y9             502.6      678.2
+
+[rebalance] target 500, 12 yr, multiple 100%
+ type     annual    value  unfunded  cumul.  exposure/value
+ pe          98.9    500     189     1187     138%
+ vc          60.7    500     116      728     123%
+ credit     214.0    500     313     2568     163%
+ real       121.0    500     231     1452     146%
+ sec        162.5    500     189     1950     138%
+
+PE at 130% multiple: annual 128.6, value 650,
+  unfunded 246, exposure 138%
+
+[lab] commit 500, 16 yr, no shift: peak outlay / back >= 0
+ pe         374  Y8
+ vc         414  Y8
+ credit     321  Y6
+ real       360  Y7
+ sec        365  Y6

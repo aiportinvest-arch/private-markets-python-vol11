@@ -1,0 +1,16 @@
+fund IRR 11.0571%
+
+  comp. rate  KS-PME  Direct Alpha  (1+IRR)/(1+k)-1
+      0.00%   1.643      +11.06%        +11.06%
+      5.00%   1.303       +5.77%         +5.77%
+      8.00%   1.140       +2.83%         +2.83%
+     10.00%   1.046       +0.96%         +0.96%
+     11.06%   1.000       +0.00%         +0.00%
+     16.00%   0.816       -4.26%         -4.26%
+
+value 500  KS-PME 0.956  Direct Alpha -0.99%
+value 600  KS-PME 1.048  Direct Alpha +1.02%
+value 700  KS-PME 1.140  Direct Alpha +2.83%
+value 800  KS-PME 1.232  Direct Alpha +4.48%
+
+to clear an 8% hurdle the value must be at least 547.7

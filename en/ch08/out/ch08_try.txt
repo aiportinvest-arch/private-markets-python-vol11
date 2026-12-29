@@ -1,0 +1,11 @@
+VC-like     mean    8.8%  median    2.0%  range  -13.8~  28.0% (width  41.8pp)
+buyout-like mean   14.4%  median   13.4%  range    9.8~  17.6% (width   7.8pp)
+VC-like top 5 mean 66.5%, other 49 mean 3.0%
+
+true mean of all filings     5.36M
+mean with blanks as zeros    4.10M (divisor 1000)
+mean without blanks          5.55M (divisor 739)
+
+54 funds, 48 aged 4 years or less
+all funds  DPI quartiles [25, 50, 75]: [0. 0. 0.]
+10y+ funds DPI quartiles             : [1.45 1.55 1.78]

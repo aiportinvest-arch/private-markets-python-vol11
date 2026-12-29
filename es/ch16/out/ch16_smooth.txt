@@ -1,0 +1,15 @@
+volatilidad real 30%, una trayectoria
+  rend. diarios x sqrt(252): 29.6%
+  18 cambios trimestr. x 2 : 36.1%
+  traspaso 1.00: vol. 36.1%, caída máx. -52.1%
+  traspaso 0.50: vol. 16.4%, caída máx. -40.5%
+  traspaso 0.25: vol.  8.5%, caída máx. -31.9%
+
+2,000 trayectorias: percentiles 5, 50, 95 estimados
+  diario x √252    29.0%  30.0%  31.0%
+  trimestral x 2   21.3%  30.3%  39.8%
+  tasación x 2      5.6%   9.2%  14.5%
+  volatilidad mercado / tasada (mediana): 3.3x
+
+5 emisores, misma volatilidad real; veces como el
+de menor volatilidad: [386, 385, 421, 381, 427]

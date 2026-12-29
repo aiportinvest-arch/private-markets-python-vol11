@@ -1,0 +1,15 @@
+al 2026-11-17 meses 61 2021-11 ~ 2026-11
+2021-11 inmob.+esp. 240.3 bill., privados 508.9 bill., públicos 319.1 bill.
+        modo resumen 47.22% | modo privado vs público 42.96%
+2025-11 inmob.+esp. 346.0 bill., privados 758.8 bill., públicos 620.1 bill.
+        modo resumen 45.60% | modo privado vs público 35.82%
+2026-11 inmob.+esp. 366.6 bill., privados 820.5 bill., públicos 791.9 bill.
+        modo resumen 44.68% | modo privado vs público 31.64%
+modo privado vs público, máximo 50.58% (2022-09)
+meses vacíos en las dos líneas: 0
+inmobiliario: último 199.8 bill., hace un año 189.6 bill., cambio a 1 año +5.4%
+activos especiales: último 166.7 bill., hace un año 156.4 bill., cambio a 1 año +6.6%
+supuesto: último mes sin activos especiales, privado vs público 20.15% (antes 31.64%)
+Form PF 2025Q3: 4,736 fondos, neto 883B, brutos 1,127B, deuda/brutos 14.8%
+Form PF 2025Q4: 4,948 fondos, neto 972B, brutos 1,257B, deuda/brutos 18.9%
+brutos/neto 1.293x, 1.233x si solo hubiera deuda, otros pasivos 3.8% de los brutos

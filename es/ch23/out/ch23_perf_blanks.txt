@@ -1,0 +1,32 @@
+1) Celdas: 2 fondos de pensiones × 6 tipos × grupos de añada 6 = 72 celdas
+  Muestra mínima para cuantiles: 5 (MINN en pipeline/build_data.py)
+  calpers buyout 2025+: n=53, TIR vacía, TVPI [0.968, 1.017, 1.152]
+  calpers vc 2025+: n=18, TIR vacía, TVPI [0.696, 1.036, 1.643]
+  calpers credit 2025+: n=8, TIR vacía, TVPI [0.965, 0.993, 1.063]
+  calstrs buyout 2025+: n=15, TIR vacía, TVPI None
+  (nota) calpers, programa completo 2025+: n=83, TIR None
+  Celdas vacías: {'irr': 47, 'tvpi': 44, 'dpi': 44}
+  Causa de las TIR vacías: {'hay fondos, pocas TIR': 4, 'fondos < 5': 43}
+  calpers: tipos con los seis grupos ninguno, tipos sin ninguno ['real', 'sec']
+  calstrs: tipos con los seis grupos ninguno, tipos sin ninguno ['sec']
+
+2) Tamaños de muestra del texto, verificados en los datos
+  sec: texto 'de 4 a 8' / datos {'calpers': 8, 'calstrs': 4}
+  real: texto 'unos diez' / datos {'calpers': 10, 'calstrs': 14}
+  calpers: 485 fondos en total, 349 son buyout (72%)
+  calstrs: 477 fondos en total, 347 son buyout (73%)
+
+3) Lo que no está
+  Índices en tools.json: ['sp500'] → no hay serie KOSPI
+  Serie indexada S&P 500 2016-12-30 ~ 2026-11-17 (41 trimestres)
+  → sin PME para flujos anteriores al primer fin de trimestre
+  Claves de tipo de Form PF: ['pe', 'vc', 'hf', 're', 'abs', 'oth', 'liq', 'tot']
+  → no hay clave de crédito privado (se usa abs)
+  Trimestres de Form PF 2013Q1 ~ 2025Q4
+
+4) Sociedades coreanas de capital riesgo: solo las registradas, por año
+  asof 2026-07-31, 2,534 fondos, 221 con propósito Secondary (4.058 billones de wones)
+    1999:1  2000:4  2004:2  2007:3  2008:1  2009:2  2010:4  2011:5
+    2012:10  2013:6  2014:27  2015:59  2016:82  2017:124  2018:110  2019:139
+    2020:184  2021:365  2022:348  2023:277  2024:267  2025:310  2026:204
+  Registradas en 2013 o antes que siguen: 38 (1.5%): las liquidadas no están en los datos

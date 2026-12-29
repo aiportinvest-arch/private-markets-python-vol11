@@ -1,0 +1,16 @@
+nombre sintético → orden base (sec→credit→real) / inverso (real→credit→sec)
+Northwind Secondary Opportunities II      sec / sec   
+Harbor Continuation Vehicle LP            sec / sec   
+Ridge Real Estate Credit Fund          credit / real    ← depende del orden
+Oak Infrastructure Secondaries            sec / real    ← depende del orden
+Cedar Strategic Partnerships III          sec / sec   
+Elm Strategic Partners Co-Invest          sec / sec   
+Pine GP-Led Fund I                         pe / pe    
+Aspen LP Interest Fund                     pe / pe    
+Maple Ventures III                         vc / vc    
+Birch Holdings LP                         unk / unk   
+Spruce Creditor Recovery Fund              hf / hf    
+Cedar Strategic Partnerships III: coincidió = Strategic Partners
+Elm Strategic Partners Co-Invest: coincidió = Strategic Partners
+Spruce Creditor Recovery Fund: coincidió = nada
+límite de palabra, Creditor y Credit: False True

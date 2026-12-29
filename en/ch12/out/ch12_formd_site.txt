@@ -1,0 +1,32 @@
+as of 2026Q1 quarters 2023Q1 ~ 2026Q1 13
+estimated secondary filings: latest 46 total 500
+2023Q1  32 filings, sold  0.83B, rank 6 of six
+2023Q2  20 filings, sold  1.81B, rank 6 of six
+2023Q3  45 filings, sold  1.59B, rank 6 of six
+2023Q4  44 filings, sold  0.23B, rank 6 of six
+2024Q1  37 filings, sold  1.59B, rank 6 of six
+2024Q2  39 filings, sold  0.46B, rank 6 of six
+2024Q3  44 filings, sold  2.19B, rank 6 of six
+2024Q4  27 filings, sold  1.38B, rank 6 of six
+2025Q1  21 filings, sold  0.46B, rank 6 of six
+2025Q2  33 filings, sold  1.47B, rank 6 of six
+2025Q3  52 filings, sold  3.64B, rank 6 of six
+2025Q4  60 filings, sold  5.41B, rank 6 of six
+2026Q1  46 filings, sold  1.75B, rank 6 of six
+totals by type: pe 13202, vc 22009, hf 4734, credit 1903, real 1318, sec 500, unk 9718
+SEC fund type (original field), totals:
+  Venture Capital Fund    22076
+  Private Equity Fund     14840
+  Other Investment Fund   11483
+  Hedge Fund               4985
+sum: SEC types 53384 / site classes 53384
+words that caught the top 20 : {'secondar': 11, 'strategic partners': 6, 'continuation': 3}
+caught only by 'strategic partners' (name, quarter, $ millions):
+  PAI Strategic Partnerships II SCSp           2025Q3   857M
+  ICONIQ Strategic Partners VIII Co-Invest, L. 2026Q1   636M
+  Strategic Partners X Private Investors, LLC  2025Q3   515M
+  GCP Strategic Partners Fund I, L.P.          2025Q3   278M
+  GCP Strategic Partners Fund I Feeder, L.P.   2025Q3   171M
+  Strategic Partners X Private Investors Offsh 2025Q3   154M
+top 20 sold 10.88B / last 4 quarters total 12.28B
+no. 1 Ares Credit Secondaries (Unlevered) LP: 3.20B, investors 2

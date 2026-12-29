@@ -1,0 +1,29 @@
+Recorte de pages.js, líneas 366-368 (3 líneas)
+Constantes: ['0.95']
+
+ bruto hurdle c-up  |  neto node  | neto Python
+  1.5x   0%  sí  |    1.1600x  |    1.1600x
+  1.5x   0%  no  |    1.1600x  |    1.1600x
+  1.5x   8%  sí  |    1.2000x  |    1.2000x
+  1.5x   8%  no  |    1.2000x  |    1.2000x
+  2.0x   0%  sí  |    1.4800x  |    1.4800x
+  2.0x   0%  no  |    1.4800x  |    1.4800x
+  2.0x   8%  sí  |    1.6000x  |    1.6000x
+  2.0x   8%  no  |    1.6000x  |    1.6000x
+  2.7x   0%  sí  |    1.9280x  |    1.9280x
+  2.7x   0%  no  |    1.9280x  |    1.9280x
+  2.7x   8%  sí  |    2.1589x  |    2.1589x
+  2.7x   8%  no  |    2.1598x  |    2.1598x
+  3.0x   0%  sí  |    2.1200x  |    2.1200x
+  3.0x   0%  no  |    2.1200x  |    2.1200x
+  3.0x   8%  sí  |    2.1589x  |    2.1589x
+  3.0x   8%  no  |    2.3518x  |    2.3518x
+  3.5x   0%  sí  |    2.4400x  |    2.4400x
+  3.5x   0%  no  |    2.4400x  |    2.4400x
+  3.5x   8%  sí  |    2.4400x  |    2.4400x
+  3.5x   8%  no  |    2.6718x  |    2.6718x
+
+20 combinaciones, mayor diferencia 0.00e+00
+pantalla 1.60x  cálculo 1.6000x  -> coincide
+pantalla 2.16x  cálculo 2.1589x  -> coincide
+pantalla 2.35x  cálculo 2.3518x  -> coincide

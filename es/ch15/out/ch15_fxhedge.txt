@@ -1,0 +1,25 @@
+Trimestres de tasas 2020Q1~2026Q4 (28)
+Trimestres en que dif. != EE. UU. 3m - CD 91d: ninguno
+
+últimos 6 trim.  EE.UU.3m  CD 91d  difer.
+  2025Q3      4.263    2.528  +1.735
+  2025Q4      3.860    2.699  +1.161
+  2026Q1      3.692    2.768  +0.924
+  2026Q2      3.731    2.852  +0.879
+  2026Q3      3.944    3.012  +0.932
+  2026Q4      4.237    3.295  +0.942
+Trimestres con diferencial negativo (cubrir rinde) 10: 2020Q1 ~ 2022Q2
+Trimestre más alto 2024Q2 1.877 pp
+Pendiente, mismo trimestre: EE. UU. 10a-2a +0.36 pp, Corea 10a-3a +0.31 pp
+
+Diferencial actual 0.942 pp -> control inicial 0.9 pp
+  control 0.900 pp: anual  7.20, 3a 21.60, lastre 0.720%
+  dato    0.942 pp: anual  7.54, 3a 22.61, lastre 0.754%
+
+Coste anual por ratio (activos 1,000, diferencial = control)
+    0%:   0.0
+   50%:   4.5
+   80%:   7.2
+  100%:   9.0
+
+Cálculo sin usar: ganancia a 3 años al 9% 295.0, menos cobertura 273.4 (7.3% menos)

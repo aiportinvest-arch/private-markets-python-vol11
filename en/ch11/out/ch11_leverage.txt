@@ -1,0 +1,25 @@
+Synthetic: gross assets 100, NAV change when assets fall 10%
+ debt    other      GAV/NAV    NAV chg
+  0.0      0.0         1.00x      -10.0%
+ 15.0      0.0         1.18x      -11.8%
+ 18.9      0.0         1.23x      -12.3%
+ 18.9      3.8         1.29x      -12.9%
+ 40.0      5.0         1.82x      -18.2%
+ 60.0      5.0         2.86x      -28.6%
+
+Synthetic: debt 18.9, other 3.8, NAV change by asset move
+ assets   -5% → NAV  -6.5%
+ assets  -10% → NAV -12.9%
+ assets  -20% → NAV -25.9%
+ assets   +5% → NAV  +6.5%
+
+Synthetic mortgage REIT: book equity 100, loans 400, debt 300
+if the market sees   0% loan loss, equity  100.0 → P/B on book 1.00
+if the market sees   5% loan loss, equity   80.0 → P/B on book 0.80
+if the market sees  10% loan loss, equity   60.0 → P/B on book 0.60
+if the market sees  15% loan loss, equity   40.0 → P/B on book 0.40
+
+Synthetic: cost book 100, value of the same assets now 180, debt 60
+book equity 40, market-value equity 120, P/B if traded at market 3.00
+P/B 0.60 · books are late: book 100, true value 60 → paid 1.00x true value
+P/B 0.60 · market cut too far: book 100, true value 100 → paid 0.60x true value

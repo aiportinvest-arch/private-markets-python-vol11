@@ -1,0 +1,21 @@
+Options as of 2026-11-19 · underlyings: 94
+
+tab   names  iv30 max      iv30 range   skew  terms   up
+credit   21  PSEC   74.8%   14.6~ 74.8%    2    12    4
+pe       10  OWL    46.9%   30.0~ 46.9%    9     9    4
+vc        2  TPVG   63.4%   22.1~ 63.4%    0     1    1
+hf        4  MNA    40.3%   23.6~ 40.3%    0     2    1
+real     56  TRTX   52.1%    0.0~ 52.1%   23    48   19
+sec       3  STEP   51.3%   34.7~ 51.3%    2     2    0
+
+iv30 = 0: ARI, AMT
+Private credit tab list, no per-expiry value: 9
+  OBDC, FSK, GBDC, PSEC, BBDC, NMFC, MFIC, TCPC, SLRC
+
+ARCC iv30 15.8%, ATM by expiry (days left: value)
+  30d: 17.85%, 58d: 17.97%, 121d: 18.82%
+  184d: 19.41%, 211d: 21.11%, 429d: 20.50%
+  days between expiries: [28, 63, 63, 27, 218]
+
+VC fund maturities: total 2,534, bars 2,518
+  busiest year 2027 (441 funds)

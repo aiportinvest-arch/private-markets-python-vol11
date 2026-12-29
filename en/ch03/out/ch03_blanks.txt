@@ -1,0 +1,22 @@
+q3([3, 8, 12, 15, 30]) = [8.0, 12.0, 15.0]
+q3([3, 8, 12, 15])     = None
+q3([1, 2, 3, 4, 100])  = [2.0, 3.0, 4.0] <- one big value is past p75
+
+72 vintage cells = 2 sources x 6 classes x 6 groups
+  irr : blank 47 (65.3%) = <5 funds 43 + 5 or more but blank 4
+  tvpi: blank 44 (61.1%) = <5 funds 43 + 5 or more but blank 1
+  dpi : blank 44 (61.1%) = <5 funds 43 + 5 or more but blank 1
+
+cells with 5+ funds that are still blank (by metric)
+  calpers  buyout  2025+    n= 53  blank ['irr']
+  calpers  vc      2025+    n= 18  blank ['irr']
+  calpers  credit  2025+    n=  8  blank ['irr']
+  calstrs  buyout  2025+    n= 15  blank ['irr', 'tvpi', 'dpi']
+
+cells by class (6 vintage groups x 2 sources = 12; TVPI blanks)
+  buyout  blank  1/12  funds 696
+  growth  blank 10/12  funds  35
+  vc      blank  6/12  funds  99
+  credit  blank  4/12  funds  96
+  real    blank 11/12  funds  24
+  sec     blank 12/12  funds  12

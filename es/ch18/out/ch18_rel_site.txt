@@ -1,0 +1,22 @@
+Capital privado, gestoras: ventana 8, 91 celdas, 0 vacías,
+  media 0.57, máx. KKR-ARES 0.97
+Crédito, NAV de BDC: ventana 8, 190 celdas, 0 vacías,
+  media 0.26, máx. GBDC-TSLX 0.90
+Entre tipos (desde 2021Q1): ventana 20, 15 celdas, 0 vacías,
+  media 0.41, máx. Cap. privado-Cap. riesgo 0.87
+  Cobertura frente a:
+    Cap. privado -0.09,
+    Cap. riesgo -0.06,
+    Inmobiliario -0.20,
+    Titulizados -0.22,
+    Otros privados +0.09
+HHI credit 20:  1100 pts, efectivos  9.1, máx. 24%
+HHI pe      7:  3868 pts, efectivos  2.6, máx. 48%
+HHI vc     12:   984 pts, efectivos 10.2, máx. 20%
+macro pe     MGR  S&P 0.70  oro 0.11  10a -0.08  (756 días)
+macro credit BDC  S&P 0.55  oro 0.08  10a -0.10  (756 días)
+macro vc     VC   S&P 0.10  oro 0.15  10a +0.02  (756 días)
+macro real   REAL S&P 0.59  oro 0.26  10a -0.36  (756 días)
+Sincronía: 9 gestoras EE. UU. y 20 BDC, total 0.61
+  11 ventanas 8t: inicio 0.79, mín. -0.46(2024Q4), final 0.58
+node KKR-BX: js 0.855708, py 0.855708

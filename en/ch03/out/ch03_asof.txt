@@ -1,0 +1,27 @@
+16 sources, built on 2026-11-19
+
+tab    srcs   earliest date ~ latest date        gap
+pe       13   2025-06-30 (calstrs) ~ 2026-11-19 (opt   )  507 d
+vc        8   2025-06-30 (calstrs) ~ 2026-11-19 (dart  )  507 d
+hf        5   2025-12-31 (formpf ) ~ 2026-11-17 (rate  )  321 d
+credit   12   2025-06-30 (calstrs) ~ 2026-11-19 (opt   )  507 d
+real      8   2025-06-30 (calstrs) ~ 2026-11-19 (ecos  )  507 d
+sec       5   2025-06-30 (calstrs) ~ 2026-11-17 (rate  )  505 d
+tools     1   2026-11-17 (idx    ) ~ 2026-11-17 (idx   )    0 d
+sources used by all six type tabs: ['formd', 'rate']
+
+PE overview, two lines: 2025Q4(2025-12-31) vs 2026-11-17: 321 days
+
+source-table date vs the date the data file records
+  formpf    table 2025Q4       file 2025Q4       same
+  formd     table 2026Q1       file 2026Q1       same
+  secfin    table 2026-09-30   file 2026-09-30   same
+  fscnav    table 2026-11-17   file 2026-11-17   same
+  kofia     table 20261031     file 20261031     same
+  kvic      table 2025-12-31   file 2025-12-31   same
+  kvic(vt)  table 2025-12-31   file 2026-07-31   differ
+  mkt       table 2026-11-19   file 2026-11-17   differ
+  opt       table 2026-11-19   file 2026-11-19   same
+  dart      table 2026-11-19   file 2026-11-19   same
+  idx       table 2026-11-17   file 2026-11-17   same
+  rate      table 2026-11-17   rate file (extra) has no date, last quarter 2026Q4

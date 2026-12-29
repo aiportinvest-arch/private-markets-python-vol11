@@ -1,0 +1,39 @@
+20 BDC, trimestres 2022Q1~2026Q3 (19), al 2026-09-30
+
+ nombre pas./act.  pas./(act.-pas.)
+ SLRC      62.0%     163.2%
+ MFIC      60.1%     150.6%
+ NMFC      56.9%     132.0%
+ BBDC      56.6%     130.5%
+ CGBD      56.5%     129.7%
+ GSBD      56.3%     129.0%
+ CSWC      56.2%     128.2%
+ FSK       56.0%     127.1%
+ BCSF      55.9%     126.9%
+ BXSL      55.6%     125.1%
+ TSLX      55.5%     124.7%
+ OBDC      55.1%     122.9%
+ GBDC      54.8%     121.3%
+ ARCC      54.4%     119.4%
+ HTGC      53.1%     113.0%
+ OCSL      51.2%     105.1%
+ FDUS      48.6%      94.4%
+ MAIN      46.9%      88.4%
+ TCPC      42.3%      73.4%
+ PSEC      26.7%      36.4%
+
+Barras 20, excluidas 0 []
+Mediana pasivos/activos 55.5% (máx. 62.0%, mín. 26.7%)
+Mediana pasivos/capital, mismas firmas 124.9%
+Mediana 55.5% convertida: 0.555/(1-0.555) = 124.9%
+Capital reportado vs (activos-pasivos): mediana 0.00%, máx. 53.95% (PSEC)
+
+Panel 03 de capital privado: gestoras pas./act. (misma fecha)
+  KKR   80.8%
+  BX    57.7%
+  APO   92.7%
+  CG    76.6%
+  ARES  70.6%
+  OWL   55.8%
+  TPG   73.0%
+  BN    vacío

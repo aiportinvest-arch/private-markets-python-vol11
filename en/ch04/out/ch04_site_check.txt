@@ -1,0 +1,12 @@
+EXAMPLE  found at line 280
+tms      found at line 283
+cfCalc   found at line 284
+xirr     found at line 293
+example rows 6 value 700 date 2025-12-31
+value  TVPI(py)  IRR(py)     IRR(js)     diff
+  600  1.5000   9.104715%   9.104715%  0.0e+00
+       on screen: TVPI 1.50x  IRR 9.1%
+  700  1.6429  11.057069%  11.057069%  0.0e+00
+       on screen: TVPI 1.64x  IRR 11.1%
+  800  1.7857  12.833388%  12.833388%  0.0e+00
+       on screen: TVPI 1.79x  IRR 12.8%

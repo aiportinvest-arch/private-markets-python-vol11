@@ -1,0 +1,41 @@
+Quarters 2013Q1~2025Q4 (52), rate-change sample 51
+Quarterly average rate: first 0.144%, last 3.895%
+Std. dev. of quarterly rate change 0.41pp, quarters with |change|<0.1pp 29
+
+type             slope(pp/pp)  R²     n
+Private equity       -2.44     0.02     51
+Venture              -6.84     0.03     51
+Hedge funds          -2.02     0.06     51
+Real estate          +0.00     0.00     51
+Securitized          -5.05     0.08     51
+Other private        -5.16     0.11     51
+
+Regime cuts c1=0.135%, c2=2.183% (screen shows 1 decimal)
+Quarters per regime (with growth) low 17, mid 16, high 18
+
+type              low rate  mid rate high rate  (avg qtrly growth)
+Private equity       4.6%      3.4%      3.2%
+Venture              9.6%      7.7%      6.6%
+Hedge funds          3.8%      0.1%      1.1%
+Real estate          3.6%      3.0%      2.3%
+Securitized          1.9%      2.9%      3.8%
+Other private        4.0%      1.9%      1.6%
+
+Private equity by regime without its biggest single quarter
+  low: 2.8% (dropped 2021Q4 34.6%, regime 0)
+  mid: 3.4% (dropped 2021Q4 34.6%, regime 0)
+  high: 3.2% (dropped 2021Q4 34.6%, regime 0)
+
+low: 2013Q2~2015Q2, 2020Q2~2022Q1
+mid: 2013Q1, 2015Q3~2018Q3, 2019Q4~2020Q1, 2022Q2
+high: 2018Q4~2019Q3, 2022Q3~2025Q4
+Quarters near a cut:
+  2013Q1 0.144% -> mid
+  2013Q2 0.116% -> low
+  2015Q1 0.113% -> low
+  2015Q2 0.126% -> low
+  2015Q3 0.135% -> mid
+  2015Q4 0.161% -> mid
+  2019Q3 2.192% -> high
+  2022Q1 0.121% -> low
+  2022Q3 2.183% -> high

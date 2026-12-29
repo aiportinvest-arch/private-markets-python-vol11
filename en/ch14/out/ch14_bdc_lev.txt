@@ -1,0 +1,39 @@
+20 BDCs, quarters 2022Q1~2026Q3 (19), as of 2026-09-30
+
+ name   liab/asset  liab/(asset-liab)
+ SLRC      62.0%     163.2%
+ MFIC      60.1%     150.6%
+ NMFC      56.9%     132.0%
+ BBDC      56.6%     130.5%
+ CGBD      56.5%     129.7%
+ GSBD      56.3%     129.0%
+ CSWC      56.2%     128.2%
+ FSK       56.0%     127.1%
+ BCSF      55.9%     126.9%
+ BXSL      55.6%     125.1%
+ TSLX      55.5%     124.7%
+ OBDC      55.1%     122.9%
+ GBDC      54.8%     121.3%
+ ARCC      54.4%     119.4%
+ HTGC      53.1%     113.0%
+ OCSL      51.2%     105.1%
+ FDUS      48.6%      94.4%
+ MAIN      46.9%      88.4%
+ TCPC      42.3%      73.4%
+ PSEC      26.7%      36.4%
+
+Bars 20, dropped 0 []
+Median liabilities/assets 55.5% (high 62.0%, low 26.7%)
+Median liabilities/equity, same firms 124.9%
+Median 55.5% converted by formula: 0.555/(1-0.555) = 124.9%
+Reported equity vs (assets-liabilities): median 0.00%, max 53.95% (PSEC)
+
+PE tab panel 03: listed manager liab/assets (same date only)
+  KKR   80.8%
+  BX    57.7%
+  APO   92.7%
+  CG    76.6%
+  ARES  70.6%
+  OWL   55.8%
+  TPG   73.0%
+  BN    blank

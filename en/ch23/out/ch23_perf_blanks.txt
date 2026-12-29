@@ -1,0 +1,32 @@
+1) Cells: 2 pensions × 6 types × vintage buckets 6 = 72 cells
+  Minimum sample for quantiles: 5 (MINN in pipeline/build_data.py)
+  calpers buyout 2025+: n=53, IRR blank, TVPI [0.968, 1.017, 1.152]
+  calpers vc 2025+: n=18, IRR blank, TVPI [0.696, 1.036, 1.643]
+  calpers credit 2025+: n=8, IRR blank, TVPI [0.965, 0.993, 1.063]
+  calstrs buyout 2025+: n=15, IRR blank, TVPI None
+  (note) calpers whole program 2025+: n=83, IRR None
+  Blank cells: {'irr': 47, 'tvpi': 44, 'dpi': 44}
+  Why IRR is blank: {'has funds, few IRR values': 4, 'fund count < 5': 43}
+  calpers: types with all six buckets none, types with none ['real', 'sec']
+  calstrs: types with all six buckets none, types with none ['sec']
+
+2) Sample sizes in the reason text, checked in the data
+  sec: text '4 to 8' / data {'calpers': 8, 'calstrs': 4}
+  real: text 'about ten' / data {'calpers': 10, 'calstrs': 14}
+  calpers: 485 funds in all, 349 are buyout (72%)
+  calstrs: 477 funds in all, 347 are buyout (73%)
+
+3) What is missing
+  Indexes in tools.json: ['sp500'] → no KOSPI series
+  S&P 500 indexed series 2016-12-30 ~ 2026-11-17 (41 quarters)
+  → no PME for cash flows before the first quarter-end
+  Form PF type keys: ['pe', 'vc', 'hf', 're', 'abs', 'oth', 'liq', 'tot']
+  → no private-credit key (abs stands in)
+  Form PF quarters 2013Q1 ~ 2025Q4
+
+4) Korean venture partnerships: registered ones only, by year
+  asof 2026-07-31, 2,534 funds, 221 with a Secondary purpose (4.058 trillion won)
+    1999:1  2000:4  2004:2  2007:3  2008:1  2009:2  2010:4  2011:5
+    2012:10  2013:6  2014:27  2015:59  2016:82  2017:124  2018:110  2019:139
+    2020:184  2021:365  2022:348  2023:277  2024:267  2025:310  2026:204
+  Registered in 2013 or earlier and still there: 38 (1.5%): liquidated old funds are not in the data

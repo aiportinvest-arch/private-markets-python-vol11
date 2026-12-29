@@ -1,0 +1,27 @@
+Base: compromiso 100, 10 años, comisión 2%, hurdle 8%, carry 20%
+Importe del hurdle 115.9, invertido 80.0
+
+  bruto  comisión     carry   b. neto  m. neto  % comis.
+  1.50x     20.0      0.0    20.0   1.200x   50.0%
+  2.00x     20.0      0.0    60.0   1.600x   25.0%
+  2.50x     20.0      0.0   100.0   2.000x   16.7%
+  2.70x     20.0      0.1   115.9   2.159x   14.8%
+  2.80x     20.0      8.1   115.9   2.159x   19.5%
+  3.00x     20.0     24.1   115.9   2.159x   27.6%
+  3.06x     20.0     28.9   115.9   2.159x   29.7%
+  3.20x     20.0     31.2   124.8   2.248x   29.1%
+  3.50x     20.0     36.0   144.0   2.440x   28.0%
+
+Múltiplo bruto en que aparece el carry:   2.699x
+Múltiplo bruto en que termina el catch-up: 3.061x
+Neto entre ambos (= 1 + hurdle/compromiso): 2.159x
+
+Con bruto 3x, al cambiar hurdle y catch-up
+  hurdle   0%: con catch-up 2.120x, sin 2.120x
+  hurdle   6%: con catch-up 2.120x, sin 2.278x
+  hurdle   8%: con catch-up 2.159x, sin 2.352x
+  hurdle  10%: con catch-up 2.400x, sin 2.400x
+
+Leer el 2% como '2% anual' o '2% en total' (bruto 2x)
+  2% anual x 10: comisión 20.0, neto 1.600x
+  2% total (0.2% anual): comisión 2.0, neto 1.960x

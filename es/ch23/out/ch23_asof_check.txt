@@ -1,0 +1,42 @@
+1) sources.json built = 2026-11-19, 16 fuentes
+  fuente    fecha en tabla  fecha archivo   ¿igual? días hasta built
+  vcs      2025          2025          año      —  (m)
+  calstrs  2025-06-30    2025-06-30    sí     507  (a)
+  formpf   2025Q4        2025Q4        sí     323  (q)
+  f13      31-DEC-2025   31-DEC-2025   sí     323  (q)
+  kvic     2025-12-31    2025-12-31    sí     323  (a)
+  formd    2026Q1        2026Q1        sí     233  (q)
+  calpers  2026-03-31    2026-03-31    sí     233  (q)
+  secfin   2026-09-30    2026-09-30    sí      50  (q)
+  kofia    20261031      20261031      sí      19  (m)
+  fscnav   2026-11-17    2026-11-17    sí       2  (d)
+  rate     2026-11-17    2026Q4        no       2  (d)
+  idx      2026-11-17    2026-11-17    sí       2  (d)
+  dart     2026-11-19    2026-11-19    sí       0  (d)
+  mkt      2026-11-19    2026-11-17    no       0  (d)
+  opt      2026-11-19    2026-11-19    sí       0  (d)
+  ecos     2026-11-19    2026Q4        no       0  (d)
+
+2) Fechas que no están en la tabla de fuentes
+  kr.vt.asof (registro de sociedades de capital riesgo) = 2026-07-31  ← la fila kvic usa fof.asof 2025-12-31
+  maturity.json asof = 2026-07-31
+  pik.json asof = 2026-11-25
+  series.json asof = 2026-09-30
+  extra.json no tiene asof. Último trimestre de tasas = 2026Q4
+
+3) Dónde el pipeline fija asof con algo que no son los datos
+  pipeline/build_dart.py:102  asof = dt.date.today().isoformat()
+  pipeline/build_data.py:141  asof = "2025"
+  pipeline/build_data.py:146  asof = "2025-12-31"
+  pipeline/build_data.py:148  asof = BUILT
+  pipeline/build_data.py:177  asof.calpers = "2026-03-31"
+  pipeline/build_data.py:177  asof.calstrs = "2025-06-30"
+  pipeline/build_data.py:245  asof = BUILT (fuente dart)
+  pipeline/build_data.py:246  asof = tools["sp500"]["asof"] (fuente rate)
+  pipeline/build_data.py:247  asof = tools["sp500"]["asof"] (fuente idx)
+  pipeline/build_data.py:248  asof = BUILT (fuente mkt)
+  pipeline/build_data.py:249  asof = BUILT (fuente opt)
+  pipeline/build_data.py:250  asof = BUILT (fuente ecos)
+  pipeline/build_market.py:128  asof = dt.date.today().isoformat()
+  pipeline/build_market.py:140  asof = "2026-07-31"
+  pipeline/build_pik.py:40  asof = dt.date.today().isoformat()

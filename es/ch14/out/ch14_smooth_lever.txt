@@ -1,0 +1,9 @@
+senda                var.  peor tr.  caída bajas 5% inf
+Activos sin cambio  14.2%  -15.5%  -28.7%   37%   -9.4%
+Suavizado            5.6%   -5.2%  -14.9%   22%   -3.8%
+Deuda 1.10x         15.6%  -17.2%  -31.8%   37%  -10.4%
+Deuda 2.41x         34.2%  -38.9%  -63.8%   41%  -24.0%
+Deuda 2.78x         39.5%  -45.0%  -70.3%   41%  -27.9%
+
+quant igual a numpy.quantile(linear): True
+Autocorrelación de orden 1  sin cambio +0.03, suavizado +0.78

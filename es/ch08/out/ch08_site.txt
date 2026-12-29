@@ -1,0 +1,25 @@
+[Form D 2025Q2~2026Q1] vc: 7,961 presentac., suma 47.2B, media 5.94M USD
+[Form D 2025Q2~2026Q1] pe: 4,620 presentac., suma 181.6B, media 39.30M USD
+[Form D 2025Q2~2026Q1] hf: 1,537 presentac., suma 62.1B, media 40.37M USD
+  venta media PE ÷ VC = 6.6x
+[calpers vc] n=54 n_irr=36 IRR=[7.45, 23.75, 41.375]
+   DPI=[0.0, 0.0, 0.01]
+   maduros n=6 IRR=[4.35, 16.0, 22.025]
+   maduros DPI=[1.136, 1.483, 2.49]
+   n por grupo de añada: ≤2009:3 2010–14:0 2015–18:3 2019–21:0 2022–24:30 2025+:18
+[calstrs vc] n=45 n_irr=45 IRR=[2.53, 8.16, 14.9]
+   DPI=[0.113, 0.959, 1.636]
+   maduros n=36 IRR=[2.808, 8.24, 15.01]
+   maduros DPI=[0.453, 1.184, 1.769]
+   n por grupo de añada: ≤2009:16 2010–14:9 2015–18:7 2019–21:8 2022–24:4 2025+:1
+[pesos por etapa 2004~2025] suma anual mín. 99.9, máx. 100.1
+  early 2004  32.5% → 2025  17.7% (d = -14.8pp)
+  mid   2004  30.0% → 2025  38.8% (d = +8.8pp)
+  late  2004  37.5% → 2025  43.6% (d = +6.1pp)
+[sociedades 2026-07-31] 2,534, tamaño total 73.7 bill. KRW
+  últimos cinco años de registro: 2022:348 2023:277 2024:267 2025:310 2026:204
+[subfondos] 1,446, gestoras líderes 333
+  primeras 3: ['한국벤처투자 43', '스마일게이트인베스트먼트 21', '대성창업투자 21']
+[vencimiento 2026-07-31] de 2,534, con año 2,518
+  más fondos: 2027 (441), más dinero: 2026 (10.8 bill. KRW)
+  vencen en 2026-2028: 1169

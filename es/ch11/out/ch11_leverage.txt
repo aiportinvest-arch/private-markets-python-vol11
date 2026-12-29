@@ -1,0 +1,25 @@
+Sintético: activos 100, cambio del patrimonio si caen 10%
+deuda    otros  activos/neto   cambio
+  0.0      0.0         1.00x      -10.0%
+ 15.0      0.0         1.18x      -11.8%
+ 18.9      0.0         1.23x      -12.3%
+ 18.9      3.8         1.29x      -12.9%
+ 40.0      5.0         1.82x      -18.2%
+ 60.0      5.0         2.86x      -28.6%
+
+Sintético: deuda 18.9, otros 3.8, cambio del patrimonio
+ activos   -5% → neto  -6.5%
+ activos  -10% → neto -12.9%
+ activos  -20% → neto -25.9%
+ activos   +5% → neto  +6.5%
+
+REIT hipotecario sintético: patrimonio 100, préstamos 400, deuda 300
+si el mercado ve   0% de pérdida, patrimonio  100.0 → P/B contable 1.00
+si el mercado ve   5% de pérdida, patrimonio   80.0 → P/B contable 0.80
+si el mercado ve  10% de pérdida, patrimonio   60.0 → P/B contable 0.60
+si el mercado ve  15% de pérdida, patrimonio   40.0 → P/B contable 0.40
+
+Sintético: costo en libros 100, valor actual 180, deuda 60
+patrimonio contable 40, a mercado 120, P/B a mercado 3.00
+P/B 0.60 · libros atrasados: libros 100, valor real 60 → se paga 1.00x el real
+P/B 0.60 · rebaja excesiva: libros 100, valor real 100 → se paga 0.60x el real
