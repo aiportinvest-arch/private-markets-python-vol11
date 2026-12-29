@@ -1,4 +1,4 @@
-# Inversión privada: inmovilice solo lo que respalda la evidencia — código de la edición de código en Python, tomo 11
+# Inversión privada: inmovilice solo lo que respalda la evidencia — código de la edición de código en Python, tomo 10
 
 Autor: Jason Lee. Scripts de los experimentos y sus resultados, una carpeta por capítulo.
 

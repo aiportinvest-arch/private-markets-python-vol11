@@ -1,4 +1,4 @@
-# Private Investing: Lock Up Only What the Evidence Supports — code of the Python Code Edition, Volume 11
+# Private Investing: Lock Up Only What the Evidence Supports — code of the Python Code Edition, Volume 10
 
 Author: Jason Lee. Experiment scripts and their output, one folder per chapter.
 
